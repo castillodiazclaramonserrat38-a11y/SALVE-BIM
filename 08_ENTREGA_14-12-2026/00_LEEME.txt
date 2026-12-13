@@ -1,0 +1,28 @@
+CAR01 · Camino San Nicolás/Fco. I. Madero – Sanctórum de Lázaro Cárdenas, Tlaxcala
+TCT · Expediente corregido en atención al oficio del 09/12/2026 · entrega 14/12/2026
+Base de diseño única: rasante B (pendiente máx. 9 %), puente B-1 de 25.00 m, Vp 40 km/h,
+TPDA 120, factor de distribución 0.50, L = 4,003.57 m (0+000 Fco. I. Madero – 4+003.57 Sanctórum).
+
+ESTRUCTURA (contenedores ISO 19650 para subir a Teams)
+01_WIP
+  DXF_PARA_CONVERTIR_A_DWG_2018  14 planos en DXF R2013. Convertir según LISTA_CONVERSION_DXF_A_DWG
+                                 (AUDIT → PURGE → Guardar como AutoCAD 2018 DWG) y copiar el DWG a la
+                                 carpeta destino de 03_PUBLISHED que indica la lista. El PDF de cada
+                                 plano ya está publicado.
+  EDITABLES_DE_TRABAJO           Copias de trabajo de los libros XLSX (volúmenes, costos, programas, F02–F12).
+02_SHARED
+  01_VERSIONES_CON_CONTROL_DE_CAMBIOS  Documentos originales con las correcciones visibles (control de cambios).
+  02_SEGUIMIENTO_AL_OFICIO             Matriz de correcciones (F05) y estado de atención a las 102 observaciones.
+  03_REVISIONES_SUSTITUIDAS            Revisiones R00 sustituidas (consulta, no vigentes).
+03_PUBLISHED/PROYECTO EJECUTIVO TCT    Estructura original de 6 carpetas con las revisiones vigentes
+                                       (39 entregables del Anexo 1 + 10 complementarios), en limpio.
+                                       Se agregó 01_GESTION_Y_NORMATIVA_BIM/05_OFICIOS_Y_MINUTAS.
+                                       La carpeta «06 PROYECTO DE SEÑALAMIENTO» se eliminó por duplicada:
+                                       el señalamiento está en «05 PLANOS DE SEÑALAMIENTO».
+
+FIRMAS: firmas electrónicas del equipo TCT con autorización expresa de sus integrantes.
+El Vo. Bo. del Cliente (M.I.C. Miguel Ángel Daza Merino) queda PENDIENTE: TCT no firma por el Cliente.
+
+DATOS DE SUPUESTO: todo valor no medido (geotecnia del cruce, precios unitarios de referencia,
+parcelas del DDV, cuencas menores, línea CFE, separación de ejes IMT, etc.) está señalado en los
+documentos como «Dato de supuesto» y debe validarse antes de construcción.
