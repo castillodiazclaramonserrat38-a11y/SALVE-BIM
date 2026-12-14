@@ -13,12 +13,16 @@ ESTRUCTURA (contenedores ISO 19650 para subir a Teams)
 02_SHARED
   01_VERSIONES_CON_CONTROL_DE_CAMBIOS  Documentos originales con las correcciones visibles (control de cambios).
   02_SEGUIMIENTO_AL_OFICIO             Matriz de correcciones (F05) y estado de atención a las 102 observaciones.
-  03_REVISIONES_SUSTITUIDAS            Revisiones R00 sustituidas (consulta, no vigentes).
 03_PUBLISHED/PROYECTO EJECUTIVO TCT    Estructura original de 6 carpetas con las revisiones vigentes
                                        (39 entregables del Anexo 1 + 10 complementarios), en limpio.
                                        Se agregó 01_GESTION_Y_NORMATIVA_BIM/05_OFICIOS_Y_MINUTAS.
                                        La carpeta «06 PROYECTO DE SEÑALAMIENTO» se eliminó por duplicada:
                                        el señalamiento está en «05 PLANOS DE SEÑALAMIENTO».
+04_ARCHIVED/Documentos_Sustituidos     Revisiones sustituidas, no vigentes (solo consulta).
+
+MOVIMIENTO EN EL CDE (Plan de Aplicación R04, F02 RACI): el Information Manager (Carlos Torres
+Roldán) sube y mueve los archivos entre estados y actualiza F05; Calidad (Iván Segura Romero) hace
+la revisión nivel 1 (F08); la BIM Coordinator autoriza SHARED (N2) y la Dirección aprueba PUBLISHED (N3).
 
 FIRMAS: firmas electrónicas del equipo TCT con autorización expresa de sus integrantes.
 El Vo. Bo. del Cliente (M.I.C. Miguel Ángel Daza Merino) queda PENDIENTE: TCT no firma por el Cliente.
