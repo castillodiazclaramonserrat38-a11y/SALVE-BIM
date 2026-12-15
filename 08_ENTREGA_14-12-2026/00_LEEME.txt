@@ -6,15 +6,16 @@ TPDA 120, factor de distribución 0.50, L = 4,003.57 m (0+000 Fco. I. Madero –
 ESTRUCTURA (contenedores ISO 19650 para subir a Teams)
 01_WIP
   DXF_PARA_CONVERTIR_A_DWG_2018  14 planos en DXF R2013. Convertir según LISTA_CONVERSION_DXF_A_DWG
-                                 (AUDIT → PURGE → Guardar como AutoCAD 2018 DWG) y copiar el DWG a la
+                                 (AUDIT → PURGE → OVERKILL → Guardar como AutoCAD 2018 DWG; anotar en REG-BIM-002-R00) y copiar el DWG a la
                                  carpeta destino de 03_PUBLISHED que indica la lista. El PDF de cada
                                  plano ya está publicado.
   EDITABLES_DE_TRABAJO           Copias de trabajo de los libros XLSX (volúmenes, costos, programas, F02–F12).
 02_SHARED
   01_VERSIONES_CON_CONTROL_DE_CAMBIOS  Documentos originales con las correcciones visibles (control de cambios).
-  02_SEGUIMIENTO_AL_OFICIO             Matriz de correcciones (F05) y estado de atención a las 102 observaciones.
+  02_SEGUIMIENTO_AL_OFICIO             Matriz de trabajo y estado de atención a las 102 observaciones.
+                                       La matriz de cierre vigente es CAR01-TCT-ZG-MAT-BIM-001-R01 (03_PUBLISHED).
 03_PUBLISHED/PROYECTO EJECUTIVO TCT    Estructura original de 6 carpetas con las revisiones vigentes
-                                       (39 entregables del Anexo 1 + 10 complementarios), en limpio.
+                                       (39 entregables del Anexo 1 + 12 complementarios), en limpio.
                                        Se agregó 01_GESTION_Y_NORMATIVA_BIM/05_OFICIOS_Y_MINUTAS.
                                        La carpeta «06 PROYECTO DE SEÑALAMIENTO» se eliminó por duplicada:
                                        el señalamiento está en «05 PLANOS DE SEÑALAMIENTO».
@@ -30,3 +31,20 @@ El Vo. Bo. del Cliente (M.I.C. Miguel Ángel Daza Merino) queda PENDIENTE: TCT n
 DATOS DE SUPUESTO: todo valor no medido (geotecnia del cruce, precios unitarios de referencia,
 parcelas del DDV, cuencas menores, línea CFE, separación de ejes IMT, etc.) está señalado en los
 documentos como «Dato de supuesto» y debe validarse antes de construcción.
+
+ESTRATEGIA DE FORMATOS: DOCX (y XLSX para contenido tabular) es la fuente única de verdad. El PDF
+es obligatorio solo en los oficios firmados (OFI-BIM-001 contrato, OFI-BIM-002 entrega) y en el
+expediente de cierre; en lo demás es copia de lectura. XLSX nativos con fórmulas. Planos en PDF
+vectorial respaldados por DWG/DXF 2018 con registro de auditoría CAD (REG-BIM-002-R00).
+
+DOCUMENTOS DE CIERRE (14/12/2026)
+  OFI-BIM-002-R01  Oficio de entrega final con Índice Maestro (05_OFICIOS_Y_MINUTAS)
+  MAT-BIM-001-R01  Matriz de Seguimiento y Cierre de las 102 claves (05_OFICIOS_Y_MINUTAS)
+  REG-BIM-001-R01  F05 con catálogo de entregables, estrategia de formatos y depuración §14
+  FOR-BIM-001-R01  Formatos F02–F12 (F08 por plano y por documento)
+  REG-BIM-002-R00  Registro de auditoría CAD
+  PRE-COS-001-R01  Presupuesto de honorarios (clave citada en el contrato OFI-BIM-001-R06)
+  LIS-BIM-001-R00  Índice de nomenclatura
+
+DUPLICADOS DEL EXPEDIENTE ORIGINAL (oficio §14): PLA-TOP-001-002-R03 repetido, PLA-TOP-001-002-V01 1,
+MAN-BIM-001-R02 (idéntico a R03) e INF-GEN-004-V01 duplicado quedan OBSOLETOS y no se publican.

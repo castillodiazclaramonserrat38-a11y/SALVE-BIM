@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461388.9322685185
+2461389.9968518517
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461388.9322685185
+2461389.9968518517
   9
 $TDUUPDATE
  40
@@ -553,7 +553,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-25D
+261
   9
 $SURFTAB1
  70
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{D10DDFE9-92F6-438C-813A-C8BB84B50940}
+{2D73272F-CD86-413D-B8DD-E4DC1F40EAF8}
   9
 $VERSIONGUID
   2
-{15EBCFD6-9488-482D-AC9A-845BE5141BCD}
+{AAC48F88-6CE3-4DAD-8152-4BB8612B3082}
   9
 $EXTNAMES
 290
@@ -3453,7 +3453,7 @@ ACAD
   0
 APPID
   5
-25A
+25E
 330
 3
 100
@@ -3467,7 +3467,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-25B
+25F
 330
 3
 100
@@ -5661,7 +5661,7 @@ AcDbPolyline
  43
 0.875
  10
-1627.5
+1565.0
  20
 25.0
  10
@@ -5671,11 +5671,11 @@ AcDbPolyline
  10
 2077.5
  20
-262.5
+282.5
  10
-1627.5
+1565.0
  20
-262.5
+282.5
   0
 TEXT
   5
@@ -5689,21 +5689,21 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-227.5
+247.5
  30
 0.0
  40
-10.5
+9.5
   1
 TERRACERÍAS Y CAMINOS TLAXCALTECAS, S.A. DE C.V. (TCT)
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-227.5
+247.5
  31
 0.0
 100
@@ -5721,9 +5721,9 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-210.0
+230.0
  30
 0.0
  40
@@ -5733,9 +5733,9 @@ Proyecto Ejecutivo CAR01 · Carretera San Nicolás / Fco. I. Madero – Sanctór
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-210.0
+230.0
  31
 0.0
 100
@@ -5753,9 +5753,9 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-197.5
+217.5
  30
 0.0
  40
@@ -5765,9 +5765,9 @@ Cliente: M.I.C. Miguel Ángel Daza Merino · Camino tipo D · Vp 40 km/h · L = 
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-197.5
+217.5
  31
 0.0
 100
@@ -5785,15 +5785,15 @@ MARCO
 100
 AcDbLine
  10
-1627.5
+1565.0
  20
-187.5
+207.5
  30
 0.0
  11
 2077.5
  21
-187.5
+207.5
  31
 0.0
   0
@@ -5809,9 +5809,9 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-170.0
+190.0
  30
 0.0
  40
@@ -5821,9 +5821,9 @@ SEÑALAMIENTO PROVISIONAL DE OBRA – DIAGRAMA LINEAL
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-170.0
+190.0
  31
 0.0
 100
@@ -5841,9 +5841,9 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-155.0
+175.0
  30
 0.0
  40
@@ -5853,9 +5853,9 @@ Diagrama lineal 0+000.00 – 2+000.00 · Esc. H 1:2500
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-155.0
+175.0
  31
 0.0
 100
@@ -5873,15 +5873,15 @@ MARCO
 100
 AcDbLine
  10
-1627.5
+1565.0
  20
-145.0
+165.0
  30
 0.0
  11
 2077.5
  21
-145.0
+165.0
  31
 0.0
   0
@@ -5897,9 +5897,9 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-130.0
+150.0
  30
 0.0
  40
@@ -5909,9 +5909,9 @@ Clave:
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-130.0
+150.0
  31
 0.0
 100
@@ -5929,9 +5929,9 @@ MARCO
 100
 AcDbText
  10
-1680.0
+1607.5
  20
-130.0
+150.0
  30
 0.0
  40
@@ -5941,9 +5941,9 @@ CAR01-TCT-TR01-PLA-SEN-002-R01-R01
   7
 ARIAL
  11
-1680.0
+1607.5
  21
-130.0
+150.0
  31
 0.0
 100
@@ -5961,9 +5961,9 @@ MARCO
 100
 AcDbText
  10
-1787.5
+1800.0
  20
-130.0
+150.0
  30
 0.0
  40
@@ -5973,9 +5973,9 @@ Hoja:
   7
 ARIAL
  11
-1787.5
+1800.0
  21
-130.0
+150.0
  31
 0.0
 100
@@ -5993,9 +5993,9 @@ MARCO
 100
 AcDbText
  10
-1830.0
+1852.5
  20
-130.0
+150.0
  30
 0.0
  40
@@ -6005,9 +6005,9 @@ AcDbText
   7
 ARIAL
  11
-1830.0
+1852.5
  21
-130.0
+150.0
  31
 0.0
 100
@@ -6025,9 +6025,9 @@ MARCO
 100
 AcDbText
  10
-1937.5
+1955.0
  20
-130.0
+150.0
  30
 0.0
  40
@@ -6037,9 +6037,9 @@ Escala:
   7
 ARIAL
  11
-1937.5
+1955.0
  21
-130.0
+150.0
  31
 0.0
 100
@@ -6057,9 +6057,9 @@ MARCO
 100
 AcDbText
  10
-1980.0
+1995.0
  20
-130.0
+150.0
  30
 0.0
  40
@@ -6069,9 +6069,9 @@ AcDbText
   7
 ARIAL
  11
-1980.0
+1995.0
  21
-130.0
+150.0
  31
 0.0
 100
@@ -6089,9 +6089,9 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-112.5
+132.5
  30
 0.0
  40
@@ -6101,9 +6101,9 @@ Fecha:
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-112.5
+132.5
  31
 0.0
 100
@@ -6121,9 +6121,9 @@ MARCO
 100
 AcDbText
  10
-1680.0
+1607.5
  20
-112.5
+132.5
  30
 0.0
  40
@@ -6133,9 +6133,9 @@ AcDbText
   7
 ARIAL
  11
-1680.0
+1607.5
  21
-112.5
+132.5
  31
 0.0
 100
@@ -6153,9 +6153,9 @@ MARCO
 100
 AcDbText
  10
-1787.5
+1800.0
  20
-112.5
+132.5
  30
 0.0
  40
@@ -6165,9 +6165,9 @@ Estado CDE:
   7
 ARIAL
  11
-1787.5
+1800.0
  21
-112.5
+132.5
  31
 0.0
 100
@@ -6185,21 +6185,21 @@ MARCO
 100
 AcDbText
  10
-1830.0
+1852.5
  20
-112.5
+132.5
  30
 0.0
  40
 5.5
   1
-03_PUBLISHED
+03_PUBLISHED · R01
   7
 ARIAL
  11
-1830.0
+1852.5
  21
-112.5
+132.5
  31
 0.0
 100
@@ -6217,9 +6217,9 @@ MARCO
 100
 AcDbText
  10
-1937.5
+1955.0
  20
-112.5
+132.5
  30
 0.0
  40
@@ -6229,9 +6229,9 @@ Unidades:
   7
 ARIAL
  11
-1937.5
+1955.0
  21
-112.5
+132.5
  31
 0.0
 100
@@ -6249,9 +6249,9 @@ MARCO
 100
 AcDbText
  10
-1980.0
+1995.0
  20
-112.5
+132.5
  30
 0.0
  40
@@ -6261,9 +6261,9 @@ m (cotas en msnm)
   7
 ARIAL
  11
-1980.0
+1995.0
  21
-112.5
+132.5
  31
 0.0
 100
@@ -6281,15 +6281,15 @@ MARCO
 100
 AcDbLine
  10
-1627.5
+1565.0
  20
-100.0
+120.0
  30
 0.0
  11
 2077.5
  21
-100.0
+120.0
  31
 0.0
   0
@@ -6305,27 +6305,27 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-85.0
+105.0
  30
 0.0
  40
-5.0
+4.75
   1
-Elaboró
+Vo. Bo. del Cliente (M.I.C. Miguel Ángel Daza Merino): pendiente de revisión. TCT no firma por el Cliente.
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-85.0
+105.0
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 B1
 330
@@ -6335,27 +6335,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-1637.5
+1565.0
  20
-72.5
+97.5
  30
 0.0
- 40
-4.5
-  1
-Leonardo David Hernández Lozano
-  7
-ARIAL
  11
-1637.5
+2077.5
  21
-72.5
+97.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -6369,21 +6361,21 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-62.5
+85.0
  30
 0.0
  40
-4.5
+5.0
   1
-(LDHL)
+Elaboró
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-62.5
+85.0
  31
 0.0
 100
@@ -6401,21 +6393,21 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-47.5
+72.5
  30
 0.0
  40
-3.75
+4.5
   1
-Firma electrónica autorizada
+Leonardo David Hernández Lozano
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-47.5
+72.5
  31
 0.0
 100
@@ -6433,21 +6425,21 @@ MARCO
 100
 AcDbText
  10
-1637.5
+1575.0
  20
-37.5
+62.5
  30
 0.0
  40
-3.75
+4.5
   1
-13/12/2026
+(LDHL)
   7
 ARIAL
  11
-1637.5
+1575.0
  21
-37.5
+62.5
  31
 0.0
 100
@@ -6465,21 +6457,21 @@ MARCO
 100
 AcDbText
  10
-1747.5
+1575.0
  20
-85.0
+47.5
  30
 0.0
  40
-5.0
+3.75
   1
-Revisó N1
+Firma electrónica autorizada
   7
 ARIAL
  11
-1747.5
+1575.0
  21
-85.0
+47.5
  31
 0.0
 100
@@ -6497,21 +6489,21 @@ MARCO
 100
 AcDbText
  10
-1747.5
+1575.0
  20
-72.5
+37.5
  30
 0.0
  40
-4.5
+3.75
   1
-Iván Segura Romero
+13/12/2026
   7
 ARIAL
  11
-1747.5
+1575.0
  21
-72.5
+37.5
  31
 0.0
 100
@@ -6529,21 +6521,21 @@ MARCO
 100
 AcDbText
  10
-1747.5
+1700.0
  20
-62.5
+85.0
  30
 0.0
  40
-4.5
+5.0
   1
-(ISR)
+Revisó N1
   7
 ARIAL
  11
-1747.5
+1700.0
  21
-62.5
+85.0
  31
 0.0
 100
@@ -6561,21 +6553,21 @@ MARCO
 100
 AcDbText
  10
-1747.5
+1700.0
  20
-47.5
+72.5
  30
 0.0
  40
-3.75
+4.5
   1
-Firma electrónica autorizada
+Iván Segura Romero
   7
 ARIAL
  11
-1747.5
+1700.0
  21
-47.5
+72.5
  31
 0.0
 100
@@ -6593,27 +6585,27 @@ MARCO
 100
 AcDbText
  10
-1747.5
+1700.0
  20
-37.5
+62.5
  30
 0.0
  40
-3.75
+4.5
   1
-13/12/2026
+(ISR)
   7
 ARIAL
  11
-1747.5
+1700.0
  21
-37.5
+62.5
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 BA
 330
@@ -6623,19 +6615,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-1742.5
+1700.0
  20
-25.0
+47.5
  30
 0.0
+ 40
+3.75
+  1
+Firma electrónica autorizada
+  7
+ARIAL
  11
-1742.5
+1700.0
  21
-100.0
+47.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -6649,27 +6649,27 @@ MARCO
 100
 AcDbText
  10
-1857.5
+1700.0
  20
-85.0
+37.5
  30
 0.0
  40
-5.0
+3.75
   1
-Revisó N2
+13/12/2026
   7
 ARIAL
  11
-1857.5
+1700.0
  21
-85.0
+37.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 BC
 330
@@ -6679,27 +6679,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-1857.5
+1695.0
  20
-72.5
+25.0
  30
 0.0
- 40
-4.5
-  1
-Clara Monserrat Castillo Díaz
-  7
-ARIAL
  11
-1857.5
+1695.0
  21
-72.5
+97.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -6713,21 +6705,21 @@ MARCO
 100
 AcDbText
  10
-1857.5
+1825.0
  20
-62.5
+85.0
  30
 0.0
  40
-4.5
+5.0
   1
-(CMCD)
+Revisó N2
   7
 ARIAL
  11
-1857.5
+1825.0
  21
-62.5
+85.0
  31
 0.0
 100
@@ -6745,21 +6737,21 @@ MARCO
 100
 AcDbText
  10
-1857.5
+1825.0
  20
-47.5
+72.5
  30
 0.0
  40
-3.75
+4.5
   1
-Firma electrónica autorizada
+Clara Monserrat Castillo Díaz
   7
 ARIAL
  11
-1857.5
+1825.0
  21
-47.5
+72.5
  31
 0.0
 100
@@ -6777,27 +6769,27 @@ MARCO
 100
 AcDbText
  10
-1857.5
+1825.0
  20
-37.5
+62.5
  30
 0.0
  40
-3.75
+4.5
   1
-13/12/2026
+(CMCD)
   7
 ARIAL
  11
-1857.5
+1825.0
  21
-37.5
+62.5
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 C0
 330
@@ -6807,19 +6799,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-1852.5
+1825.0
  20
-25.0
+47.5
  30
 0.0
+ 40
+3.75
+  1
+Firma electrónica autorizada
+  7
+ARIAL
  11
-1852.5
+1825.0
  21
-100.0
+47.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -6833,27 +6833,27 @@ MARCO
 100
 AcDbText
  10
-1967.5
+1825.0
  20
-85.0
+37.5
  30
 0.0
  40
-5.0
+3.75
   1
-Aprobó N3
+13/12/2026
   7
 ARIAL
  11
-1967.5
+1825.0
  21
-85.0
+37.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 C2
 330
@@ -6863,27 +6863,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-1967.5
+1820.0
  20
-72.5
+25.0
  30
 0.0
- 40
-4.5
-  1
-Ana Karen Gayosso Cabrera
-  7
-ARIAL
  11
-1967.5
+1820.0
  21
-72.5
+97.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -6897,21 +6889,21 @@ MARCO
 100
 AcDbText
  10
-1967.5
+1950.0
  20
-62.5
+85.0
  30
 0.0
  40
-4.5
+5.0
   1
-(AKGC)
+Aprobó N3
   7
 ARIAL
  11
-1967.5
+1950.0
  21
-62.5
+85.0
  31
 0.0
 100
@@ -6929,21 +6921,21 @@ MARCO
 100
 AcDbText
  10
-1967.5
+1950.0
  20
-47.5
+72.5
  30
 0.0
  40
-3.75
+4.5
   1
-Firma electrónica autorizada
+Ana Karen Gayosso Cabrera
   7
 ARIAL
  11
-1967.5
+1950.0
  21
-47.5
+72.5
  31
 0.0
 100
@@ -6961,7 +6953,71 @@ MARCO
 100
 AcDbText
  10
-1967.5
+1950.0
+ 20
+62.5
+ 30
+0.0
+ 40
+4.5
+  1
+(AKGC)
+  7
+ARIAL
+ 11
+1950.0
+ 21
+62.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+MARCO
+100
+AcDbText
+ 10
+1950.0
+ 20
+47.5
+ 30
+0.0
+ 40
+3.75
+  1
+Firma electrónica autorizada
+  7
+ARIAL
+ 11
+1950.0
+ 21
+47.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+MARCO
+100
+AcDbText
+ 10
+1950.0
  20
 37.5
  30
@@ -6973,7 +7029,7 @@ AcDbText
   7
 ARIAL
  11
-1967.5
+1950.0
  21
 37.5
  31
@@ -6983,7 +7039,7 @@ AcDbText
   0
 LINE
   5
-C6
+C8
 330
 17
 100
@@ -6993,81 +7049,17 @@ MARCO
 100
 AcDbLine
  10
-1962.5
+1945.0
  20
 25.0
  30
 0.0
  11
-1962.5
+1945.0
  21
-100.0
+97.5
  31
 0.0
-  0
-TEXT
-  5
-C7
-330
-17
-100
-AcDbEntity
-  8
-TEXTO
-100
-AcDbText
- 10
-1627.5
- 20
-282.5
- 30
-0.0
- 40
-5.0
-  1
-Desvío provisional en el cruce de la barranca por camino existente durante el montaje de trabes.
-  7
-ARIAL
- 11
-1627.5
- 21
-282.5
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-C8
-330
-17
-100
-AcDbEntity
-  8
-TEXTO
-100
-AcDbText
- 10
-1627.5
- 20
-291.5
- 30
-0.0
- 40
-5.0
-  1
-Banderero en cada frente; cierres por voladura máximo 30 min con aviso previo.
-  7
-ARIAL
- 11
-1627.5
- 21
-291.5
- 31
-0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -7081,21 +7073,21 @@ TEXTO
 100
 AcDbText
  10
-1627.5
+1565.0
  20
-300.5
+302.5
  30
 0.0
  40
 5.0
   1
-NOM-086-SCT2-2015. Velocidad en zona de obra 30 km/h (SRP-9).
+Desvío provisional en el cruce de la barranca por camino existente durante el montaje de trabes.
   7
 ARIAL
  11
-1627.5
+1565.0
  21
-300.5
+302.5
  31
 0.0
 100
@@ -7113,9 +7105,73 @@ TEXTO
 100
 AcDbText
  10
-1627.5
+1565.0
  20
-312.0
+311.5
+ 30
+0.0
+ 40
+5.0
+  1
+Banderero en cada frente; cierres por voladura máximo 30 min con aviso previo.
+  7
+ARIAL
+ 11
+1565.0
+ 21
+311.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+1565.0
+ 20
+320.5
+ 30
+0.0
+ 40
+5.0
+  1
+NOM-086-SCT2-2023. Velocidad en zona de obra 30 km/h (SRP-9).
+  7
+ARIAL
+ 11
+1565.0
+ 21
+320.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+1565.0
+ 20
+332.0
  30
 0.0
  40
@@ -7125,9 +7181,9 @@ NOTAS
   7
 ARIAL
  11
-1627.5
+1565.0
  21
-312.0
+332.0
  31
 0.0
 100
@@ -7135,7 +7191,7 @@ AcDbText
   0
 TEXT
   5
-CB
+CD
 330
 17
 100
@@ -7167,7 +7223,7 @@ AcDbText
   0
 TEXT
   5
-CC
+CE
 330
 17
 100
@@ -7199,7 +7255,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-CD
+CF
 330
 17
 100
@@ -7635,7 +7691,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-CE
+D0
 330
 17
 100
@@ -8071,7 +8127,7 @@ AcDbPolyline
   0
 LINE
   5
-CF
+D1
 330
 17
 100
@@ -8095,7 +8151,7 @@ AcDbLine
   0
 LINE
   5
-D0
+D2
 330
 17
 100
@@ -8119,7 +8175,7 @@ AcDbLine
   0
 TEXT
   5
-D1
+D3
 330
 17
 100
@@ -8155,7 +8211,7 @@ AcDbText
   0
 LINE
   5
-D2
+D4
 330
 17
 100
@@ -8179,7 +8235,7 @@ AcDbLine
   0
 TEXT
   5
-D3
+D5
 330
 17
 100
@@ -8215,7 +8271,7 @@ AcDbText
   0
 LINE
   5
-D4
+D6
 330
 17
 100
@@ -8239,7 +8295,7 @@ AcDbLine
   0
 TEXT
   5
-D5
+D7
 330
 17
 100
@@ -8275,7 +8331,7 @@ AcDbText
   0
 LINE
   5
-D6
+D8
 330
 17
 100
@@ -8299,7 +8355,7 @@ AcDbLine
   0
 TEXT
   5
-D7
+D9
 330
 17
 100
@@ -8335,7 +8391,7 @@ AcDbText
   0
 LINE
   5
-D8
+DA
 330
 17
 100
@@ -8359,7 +8415,7 @@ AcDbLine
   0
 TEXT
   5
-D9
+DB
 330
 17
 100
@@ -8395,7 +8451,7 @@ AcDbText
   0
 LINE
   5
-DA
+DC
 330
 17
 100
@@ -8419,7 +8475,7 @@ AcDbLine
   0
 TEXT
   5
-DB
+DD
 330
 17
 100
@@ -8455,7 +8511,7 @@ AcDbText
   0
 LINE
   5
-DC
+DE
 330
 17
 100
@@ -8479,7 +8535,7 @@ AcDbLine
   0
 TEXT
   5
-DD
+DF
 330
 17
 100
@@ -8515,7 +8571,7 @@ AcDbText
   0
 LINE
   5
-DE
+E0
 330
 17
 100
@@ -8539,7 +8595,7 @@ AcDbLine
   0
 TEXT
   5
-DF
+E1
 330
 17
 100
@@ -8575,7 +8631,7 @@ AcDbText
   0
 LINE
   5
-E0
+E2
 330
 17
 100
@@ -8599,7 +8655,7 @@ AcDbLine
   0
 TEXT
   5
-E1
+E3
 330
 17
 100
@@ -8635,7 +8691,7 @@ AcDbText
   0
 LINE
   5
-E2
+E4
 330
 17
 100
@@ -8659,7 +8715,7 @@ AcDbLine
   0
 TEXT
   5
-E3
+E5
 330
 17
 100
@@ -8695,7 +8751,7 @@ AcDbText
   0
 LINE
   5
-E4
+E6
 330
 17
 100
@@ -8719,7 +8775,7 @@ AcDbLine
   0
 TEXT
   5
-E5
+E7
 330
 17
 100
@@ -8755,7 +8811,7 @@ AcDbText
   0
 LINE
   5
-E6
+E8
 330
 17
 100
@@ -8779,7 +8835,7 @@ AcDbLine
   0
 TEXT
   5
-E7
+E9
 330
 17
 100
@@ -8815,7 +8871,7 @@ AcDbText
   0
 LINE
   5
-E8
+EA
 330
 17
 100
@@ -8839,7 +8895,7 @@ AcDbLine
   0
 TEXT
   5
-E9
+EB
 330
 17
 100
@@ -8875,7 +8931,7 @@ AcDbText
   0
 LINE
   5
-EA
+EC
 330
 17
 100
@@ -8899,7 +8955,7 @@ AcDbLine
   0
 TEXT
   5
-EB
+ED
 330
 17
 100
@@ -8935,7 +8991,7 @@ AcDbText
   0
 LINE
   5
-EC
+EE
 330
 17
 100
@@ -8959,7 +9015,7 @@ AcDbLine
   0
 TEXT
   5
-ED
+EF
 330
 17
 100
@@ -8995,7 +9051,7 @@ AcDbText
   0
 LINE
   5
-EE
+F0
 330
 17
 100
@@ -9019,7 +9075,7 @@ AcDbLine
   0
 TEXT
   5
-EF
+F1
 330
 17
 100
@@ -9055,7 +9111,7 @@ AcDbText
   0
 LINE
   5
-F0
+F2
 330
 17
 100
@@ -9079,7 +9135,7 @@ AcDbLine
   0
 TEXT
   5
-F1
+F3
 330
 17
 100
@@ -9115,7 +9171,7 @@ AcDbText
   0
 LINE
   5
-F2
+F4
 330
 17
 100
@@ -9139,7 +9195,7 @@ AcDbLine
   0
 TEXT
   5
-F3
+F5
 330
 17
 100
@@ -9175,7 +9231,7 @@ AcDbText
   0
 LINE
   5
-F4
+F6
 330
 17
 100
@@ -9199,7 +9255,7 @@ AcDbLine
   0
 TEXT
   5
-F5
+F7
 330
 17
 100
@@ -9235,7 +9291,7 @@ AcDbText
   0
 LINE
   5
-F6
+F8
 330
 17
 100
@@ -9259,7 +9315,7 @@ AcDbLine
   0
 TEXT
   5
-F7
+F9
 330
 17
 100
@@ -9295,7 +9351,7 @@ AcDbText
   0
 LINE
   5
-F8
+FA
 330
 17
 100
@@ -9319,7 +9375,7 @@ AcDbLine
   0
 TEXT
   5
-F9
+FB
 330
 17
 100
@@ -9355,7 +9411,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-FA
+FC
 330
 17
 100
@@ -9381,7 +9437,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-FB
+FD
 330
 17
 100
@@ -9407,7 +9463,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-FC
+FE
 330
 17
 100
@@ -9433,7 +9489,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-FD
+FF
 330
 17
 100
@@ -9459,7 +9515,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-FE
+100
 330
 17
 100
@@ -9485,7 +9541,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-FF
+101
 330
 17
 100
@@ -9511,7 +9567,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-100
+102
 330
 17
 100
@@ -9537,7 +9593,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-101
+103
 330
 17
 100
@@ -9563,7 +9619,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-102
+104
 330
 17
 100
@@ -9589,7 +9645,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-103
+105
 330
 17
 100
@@ -9615,7 +9671,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-104
+106
 330
 17
 100
@@ -9641,7 +9697,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-105
+107
 330
 17
 100
@@ -9667,7 +9723,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-106
+108
 330
 17
 100
@@ -9693,7 +9749,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-107
+109
 330
 17
 100
@@ -9719,7 +9775,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-108
+10A
 330
 17
 100
@@ -9745,7 +9801,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-109
+10B
 330
 17
 100
@@ -9771,7 +9827,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-10A
+10C
 330
 17
 100
@@ -9797,7 +9853,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-10B
+10D
 330
 17
 100
@@ -9823,7 +9879,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-10C
+10E
 330
 17
 100
@@ -9849,7 +9905,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-10D
+10F
 330
 17
 100
@@ -9875,7 +9931,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-10E
+110
 330
 17
 100
@@ -9901,7 +9957,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-10F
+111
 330
 17
 100
@@ -9927,7 +9983,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-110
+112
 330
 17
 100
@@ -9953,7 +10009,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-111
+113
 330
 17
 100
@@ -9979,7 +10035,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-112
+114
 330
 17
 100
@@ -10005,7 +10061,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-113
+115
 330
 17
 100
@@ -10031,7 +10087,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-114
+116
 330
 17
 100
@@ -10057,7 +10113,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-115
+117
 330
 17
 100
@@ -10083,7 +10139,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-116
+118
 330
 17
 100
@@ -10109,7 +10165,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-117
+119
 330
 17
 100
@@ -10135,7 +10191,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-118
+11A
 330
 17
 100
@@ -10161,7 +10217,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-119
+11B
 330
 17
 100
@@ -10187,7 +10243,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-11A
+11C
 330
 17
 100
@@ -10213,7 +10269,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-11B
+11D
 330
 17
 100
@@ -10239,7 +10295,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-11C
+11E
 330
 17
 100
@@ -10265,7 +10321,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-11D
+11F
 330
 17
 100
@@ -10291,7 +10347,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-11E
+120
 330
 17
 100
@@ -10317,7 +10373,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-11F
+121
 330
 17
 100
@@ -10343,7 +10399,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-120
+122
 330
 17
 100
@@ -10369,7 +10425,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-121
+123
 330
 17
 100
@@ -10395,70 +10451,6 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-122
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-840.0
- 20
-948.0
- 10
-860.0
- 20
-948.0
- 10
-860.0
- 20
-954.0
- 10
-840.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-123
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-860.0
- 20
-948.0
- 10
-880.0
- 20
-948.0
- 10
-880.0
- 20
-954.0
- 10
-860.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
 124
 330
 17
@@ -10473,19 +10465,19 @@ AcDbPolyline
  70
 1
  10
-880.0
+840.0
  20
 948.0
  10
-900.0
+860.0
  20
 948.0
  10
-900.0
+860.0
  20
 954.0
  10
-880.0
+840.0
  20
 954.0
   0
@@ -10505,19 +10497,19 @@ AcDbPolyline
  70
 1
  10
-900.0
+860.0
  20
 948.0
  10
-917.5
+880.0
  20
 948.0
  10
-917.5
+880.0
  20
 954.0
  10
-900.0
+860.0
  20
 954.0
   0
@@ -10537,19 +10529,19 @@ AcDbPolyline
  70
 1
  10
-917.5
+880.0
  20
 948.0
  10
-920.0
+900.0
  20
 948.0
  10
-920.0
+900.0
  20
 954.0
  10
-917.5
+880.0
  20
 954.0
   0
@@ -10569,19 +10561,19 @@ AcDbPolyline
  70
 1
  10
-920.0
+900.0
  20
 948.0
  10
-921.54
+917.5
  20
 948.0
  10
-921.54
+917.5
  20
 954.0
  10
-920.0
+900.0
  20
 954.0
   0
@@ -10601,19 +10593,19 @@ AcDbPolyline
  70
 1
  10
-921.54
+917.5
  20
 948.0
  10
-940.0
+920.0
  20
 948.0
  10
-940.0
+920.0
  20
 954.0
  10
-921.54
+917.5
  20
 954.0
   0
@@ -10633,19 +10625,19 @@ AcDbPolyline
  70
 1
  10
-940.0
+920.0
  20
 948.0
  10
-942.5
+921.54
  20
 948.0
  10
-942.5
+921.54
  20
 954.0
  10
-940.0
+920.0
  20
 954.0
   0
@@ -10665,19 +10657,19 @@ AcDbPolyline
  70
 1
  10
-942.5
+921.54
  20
 948.0
  10
-960.0
+940.0
  20
 948.0
  10
-960.0
+940.0
  20
 954.0
  10
-942.5
+921.54
  20
 954.0
   0
@@ -10697,6 +10689,70 @@ AcDbPolyline
  70
 1
  10
+940.0
+ 20
+948.0
+ 10
+942.5
+ 20
+948.0
+ 10
+942.5
+ 20
+954.0
+ 10
+940.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+12C
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+942.5
+ 20
+948.0
+ 10
+960.0
+ 20
+948.0
+ 10
+960.0
+ 20
+954.0
+ 10
+942.5
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+12D
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
 960.0
  20
 948.0
@@ -10715,7 +10771,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-12C
+12E
 330
 17
 100
@@ -10747,7 +10803,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-12D
+12F
 330
 17
 100
@@ -10773,7 +10829,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-12E
+130
 330
 17
 100
@@ -10799,7 +10855,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-12F
+131
 330
 17
 100
@@ -10825,7 +10881,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-130
+132
 330
 17
 100
@@ -10851,7 +10907,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-131
+133
 330
 17
 100
@@ -10877,7 +10933,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-132
+134
 330
 17
 100
@@ -10903,7 +10959,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-133
+135
 330
 17
 100
@@ -10929,7 +10985,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-134
+136
 330
 17
 100
@@ -10955,7 +11011,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-135
+137
 330
 17
 100
@@ -10981,7 +11037,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-136
+138
 330
 17
 100
@@ -11007,7 +11063,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-137
+139
 330
 17
 100
@@ -11033,7 +11089,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-138
+13A
 330
 17
 100
@@ -11059,7 +11115,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-139
+13B
 330
 17
 100
@@ -11085,7 +11141,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-13A
+13C
 330
 17
 100
@@ -11111,7 +11167,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-13B
+13D
 330
 17
 100
@@ -11137,7 +11193,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-13C
+13E
 330
 17
 100
@@ -11163,7 +11219,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-13D
+13F
 330
 17
 100
@@ -11189,7 +11245,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-13E
+140
 330
 17
 100
@@ -11215,7 +11271,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-13F
+141
 330
 17
 100
@@ -11241,7 +11297,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-140
+142
 330
 17
 100
@@ -11267,7 +11323,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-141
+143
 330
 17
 100
@@ -11293,7 +11349,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-142
+144
 330
 17
 100
@@ -11319,7 +11375,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-143
+145
 330
 17
 100
@@ -11345,7 +11401,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-144
+146
 330
 17
 100
@@ -11371,7 +11427,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-145
+147
 330
 17
 100
@@ -11397,7 +11453,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-146
+148
 330
 17
 100
@@ -11423,7 +11479,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-147
+149
 330
 17
 100
@@ -11449,7 +11505,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-148
+14A
 330
 17
 100
@@ -11475,7 +11531,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-149
+14B
 330
 17
 100
@@ -11501,7 +11557,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14A
+14C
 330
 17
 100
@@ -11527,7 +11583,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14B
+14D
 330
 17
 100
@@ -11553,7 +11609,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14C
+14E
 330
 17
 100
@@ -11579,7 +11635,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14D
+14F
 330
 17
 100
@@ -11605,7 +11661,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14E
+150
 330
 17
 100
@@ -11631,7 +11687,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14F
+151
 330
 17
 100
@@ -11657,7 +11713,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-150
+152
 330
 17
 100
@@ -11683,7 +11739,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-151
+153
 330
 17
 100
@@ -11709,7 +11765,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-152
+154
 330
 17
 100
@@ -11735,7 +11791,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-153
+155
 330
 17
 100
@@ -11761,7 +11817,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-154
+156
 330
 17
 100
@@ -11787,7 +11843,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-155
+157
 330
 17
 100
@@ -11813,7 +11869,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-156
+158
 330
 17
 100
@@ -11839,7 +11895,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-157
+159
 330
 17
 100
@@ -11865,7 +11921,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-158
+15A
 330
 17
 100
@@ -11891,7 +11947,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-159
+15B
 330
 17
 100
@@ -11917,7 +11973,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15A
+15C
 330
 17
 100
@@ -11943,7 +11999,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15B
+15D
 330
 17
 100
@@ -11969,7 +12025,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15C
+15E
 330
 17
 100
@@ -11995,7 +12051,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15D
+15F
 330
 17
 100
@@ -12021,7 +12077,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15E
+160
 330
 17
 100
@@ -12047,7 +12103,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15F
+161
 330
 17
 100
@@ -12073,7 +12129,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-160
+162
 330
 17
 100
@@ -12099,7 +12155,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-161
+163
 330
 17
 100
@@ -12125,7 +12181,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-162
+164
 330
 17
 100
@@ -12157,7 +12213,7 @@ AcDbPolyline
   0
 TEXT
   5
-163
+165
 330
 17
 100
@@ -12193,7 +12249,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-164
+166
 330
 17
 100
@@ -12219,7 +12275,7 @@ AcDbPolyline
   0
 TEXT
   5
-165
+167
 330
 17
 100
@@ -12251,7 +12307,7 @@ AcDbText
   0
 LINE
   5
-166
+168
 330
 17
 100
@@ -12275,7 +12331,7 @@ AcDbLine
   0
 CIRCLE
   5
-167
+169
 330
 17
 100
@@ -12295,7 +12351,7 @@ AcDbCircle
   0
 TEXT
   5
-168
+16A
 330
 17
 100
@@ -12329,7 +12385,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-169
+16B
 330
 17
 100
@@ -12355,7 +12411,7 @@ AcDbPolyline
   0
 TEXT
   5
-16A
+16C
 330
 17
 100
@@ -12387,7 +12443,7 @@ AcDbText
   0
 LINE
   5
-16B
+16D
 330
 17
 100
@@ -12411,7 +12467,7 @@ AcDbLine
   0
 CIRCLE
   5
-16C
+16E
 330
 17
 100
@@ -12431,7 +12487,7 @@ AcDbCircle
   0
 TEXT
   5
-16D
+16F
 330
 17
 100
@@ -12465,7 +12521,7 @@ AcDbText
   0
 LINE
   5
-16E
+170
 330
 17
 100
@@ -12489,7 +12545,7 @@ AcDbLine
   0
 CIRCLE
   5
-16F
+171
 330
 17
 100
@@ -12509,7 +12565,7 @@ AcDbCircle
   0
 TEXT
   5
-170
+172
 330
 17
 100
@@ -12543,7 +12599,7 @@ AcDbText
   0
 LINE
   5
-171
+173
 330
 17
 100
@@ -12567,7 +12623,7 @@ AcDbLine
   0
 CIRCLE
   5
-172
+174
 330
 17
 100
@@ -12587,7 +12643,7 @@ AcDbCircle
   0
 TEXT
   5
-173
+175
 330
 17
 100
@@ -12621,7 +12677,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-174
+176
 330
 17
 100
@@ -12647,7 +12703,7 @@ AcDbPolyline
   0
 TEXT
   5
-175
+177
 330
 17
 100
@@ -12679,7 +12735,7 @@ AcDbText
   0
 LINE
   5
-176
+178
 330
 17
 100
@@ -12703,7 +12759,7 @@ AcDbLine
   0
 CIRCLE
   5
-177
+179
 330
 17
 100
@@ -12723,7 +12779,7 @@ AcDbCircle
   0
 TEXT
   5
-178
+17A
 330
 17
 100
@@ -12757,7 +12813,7 @@ AcDbText
   0
 LINE
   5
-179
+17B
 330
 17
 100
@@ -12781,7 +12837,7 @@ AcDbLine
   0
 CIRCLE
   5
-17A
+17C
 330
 17
 100
@@ -12801,7 +12857,7 @@ AcDbCircle
   0
 TEXT
   5
-17B
+17D
 330
 17
 100
@@ -12835,7 +12891,7 @@ AcDbText
   0
 LINE
   5
-17C
+17E
 330
 17
 100
@@ -12859,7 +12915,7 @@ AcDbLine
   0
 CIRCLE
   5
-17D
+17F
 330
 17
 100
@@ -12879,7 +12935,7 @@ AcDbCircle
   0
 TEXT
   5
-17E
+180
 330
 17
 100
@@ -12913,7 +12969,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-17F
+181
 330
 17
 100
@@ -12945,7 +13001,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-180
+182
 330
 17
 100
@@ -12979,7 +13035,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-181
+183
 330
 17
 100
@@ -12995,7 +13051,7 @@ AcDbPolyline
  43
 0.875
  10
-4127.5
+4065.0
  20
 25.0
  10
@@ -13005,75 +13061,11 @@ AcDbPolyline
  10
 4577.5
  20
-262.5
+282.5
  10
-4127.5
+4065.0
  20
-262.5
-  0
-TEXT
-  5
-182
-330
-17
-100
-AcDbEntity
-  8
-MARCO
-100
-AcDbText
- 10
-4137.5
- 20
-227.5
- 30
-0.0
- 40
-10.5
-  1
-TERRACERÍAS Y CAMINOS TLAXCALTECAS, S.A. DE C.V. (TCT)
-  7
-ARIAL
- 11
-4137.5
- 21
-227.5
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-183
-330
-17
-100
-AcDbEntity
-  8
-MARCO
-100
-AcDbText
- 10
-4137.5
- 20
-210.0
- 30
-0.0
- 40
-5.75
-  1
-Proyecto Ejecutivo CAR01 · Carretera San Nicolás / Fco. I. Madero – Sanctórum de Lázaro Cárdenas, Tlaxcala
-  7
-ARIAL
- 11
-4137.5
- 21
-210.0
- 31
-0.0
-100
-AcDbText
+282.5
   0
 TEXT
   5
@@ -13087,27 +13079,27 @@ MARCO
 100
 AcDbText
  10
-4137.5
+4075.0
  20
-197.5
+247.5
  30
 0.0
  40
-5.75
+9.5
   1
-Cliente: M.I.C. Miguel Ángel Daza Merino · Camino tipo D · Vp 40 km/h · L = 4,003.57 m
+TERRACERÍAS Y CAMINOS TLAXCALTECAS, S.A. DE C.V. (TCT)
   7
 ARIAL
  11
-4137.5
+4075.0
  21
-197.5
+247.5
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 185
 330
@@ -13117,19 +13109,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-4127.5
+4075.0
  20
-187.5
+230.0
  30
 0.0
+ 40
+5.75
+  1
+Proyecto Ejecutivo CAR01 · Carretera San Nicolás / Fco. I. Madero – Sanctórum de Lázaro Cárdenas, Tlaxcala
+  7
+ARIAL
  11
-4577.5
+4075.0
  21
-187.5
+230.0
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -13143,27 +13143,27 @@ MARCO
 100
 AcDbText
  10
-4137.5
+4075.0
  20
-170.0
+217.5
  30
 0.0
  40
-8.5
+5.75
   1
-SEÑALAMIENTO PROVISIONAL DE OBRA – DIAGRAMA LINEAL
+Cliente: M.I.C. Miguel Ángel Daza Merino · Camino tipo D · Vp 40 km/h · L = 4,003.57 m
   7
 ARIAL
  11
-4137.5
+4075.0
  21
-170.0
+217.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 187
 330
@@ -13173,29 +13173,21 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-4137.5
+4065.0
  20
-155.0
+207.5
  30
 0.0
- 40
-6.25
-  1
-Diagrama lineal 2+000.00 – 4+003.57 · Esc. H 1:2500
-  7
-ARIAL
  11
-4137.5
+4577.5
  21
-155.0
+207.5
  31
 0.0
-100
-AcDbText
   0
-LINE
+TEXT
   5
 188
 330
@@ -13205,19 +13197,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-4127.5
+4075.0
  20
-145.0
+190.0
  30
 0.0
+ 40
+8.5
+  1
+SEÑALAMIENTO PROVISIONAL DE OBRA – DIAGRAMA LINEAL
+  7
+ARIAL
  11
-4577.5
+4075.0
  21
-145.0
+190.0
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -13231,27 +13231,27 @@ MARCO
 100
 AcDbText
  10
-4137.5
+4075.0
  20
-130.0
+175.0
  30
 0.0
  40
-5.0
+6.25
   1
-Clave:
+Diagrama lineal 2+000.00 – 4+003.57 · Esc. H 1:2500
   7
 ARIAL
  11
-4137.5
+4075.0
  21
-130.0
+175.0
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 18A
 330
@@ -13261,27 +13261,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-4180.0
+4065.0
  20
-130.0
+165.0
  30
 0.0
- 40
-5.5
-  1
-CAR01-TCT-TR01-PLA-SEN-002-R01-R01
-  7
-ARIAL
  11
-4180.0
+4577.5
  21
-130.0
+165.0
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -13295,21 +13287,21 @@ MARCO
 100
 AcDbText
  10
-4287.5
+4075.0
  20
-130.0
+150.0
  30
 0.0
  40
 5.0
   1
-Hoja:
+Clave:
   7
 ARIAL
  11
-4287.5
+4075.0
  21
-130.0
+150.0
  31
 0.0
 100
@@ -13327,21 +13319,21 @@ MARCO
 100
 AcDbText
  10
-4330.0
+4107.5
  20
-130.0
+150.0
  30
 0.0
  40
 5.5
   1
-2 de 2
+CAR01-TCT-TR01-PLA-SEN-002-R01-R01
   7
 ARIAL
  11
-4330.0
+4107.5
  21
-130.0
+150.0
  31
 0.0
 100
@@ -13359,21 +13351,21 @@ MARCO
 100
 AcDbText
  10
-4437.5
+4300.0
  20
-130.0
+150.0
  30
 0.0
  40
 5.0
   1
-Escala:
+Hoja:
   7
 ARIAL
  11
-4437.5
+4300.0
  21
-130.0
+150.0
  31
 0.0
 100
@@ -13391,21 +13383,21 @@ MARCO
 100
 AcDbText
  10
-4480.0
+4352.5
  20
-130.0
+150.0
  30
 0.0
  40
 5.5
   1
-1:2,500
+2 de 2
   7
 ARIAL
  11
-4480.0
+4352.5
  21
-130.0
+150.0
  31
 0.0
 100
@@ -13423,21 +13415,21 @@ MARCO
 100
 AcDbText
  10
-4137.5
+4455.0
  20
-112.5
+150.0
  30
 0.0
  40
 5.0
   1
-Fecha:
+Escala:
   7
 ARIAL
  11
-4137.5
+4455.0
  21
-112.5
+150.0
  31
 0.0
 100
@@ -13455,21 +13447,21 @@ MARCO
 100
 AcDbText
  10
-4180.0
+4495.0
  20
-112.5
+150.0
  30
 0.0
  40
 5.5
   1
-13/12/2026
+1:2,500
   7
 ARIAL
  11
-4180.0
+4495.0
  21
-112.5
+150.0
  31
 0.0
 100
@@ -13487,21 +13479,21 @@ MARCO
 100
 AcDbText
  10
-4287.5
+4075.0
  20
-112.5
+132.5
  30
 0.0
  40
 5.0
   1
-Estado CDE:
+Fecha:
   7
 ARIAL
  11
-4287.5
+4075.0
  21
-112.5
+132.5
  31
 0.0
 100
@@ -13519,21 +13511,21 @@ MARCO
 100
 AcDbText
  10
-4330.0
+4107.5
  20
-112.5
+132.5
  30
 0.0
  40
 5.5
   1
-03_PUBLISHED
+13/12/2026
   7
 ARIAL
  11
-4330.0
+4107.5
  21
-112.5
+132.5
  31
 0.0
 100
@@ -13551,21 +13543,21 @@ MARCO
 100
 AcDbText
  10
-4437.5
+4300.0
  20
-112.5
+132.5
  30
 0.0
  40
 5.0
   1
-Unidades:
+Estado CDE:
   7
 ARIAL
  11
-4437.5
+4300.0
  21
-112.5
+132.5
  31
 0.0
 100
@@ -13583,27 +13575,27 @@ MARCO
 100
 AcDbText
  10
-4480.0
+4352.5
  20
-112.5
+132.5
  30
 0.0
  40
 5.5
   1
-m (cotas en msnm)
+03_PUBLISHED · R01
   7
 ARIAL
  11
-4480.0
+4352.5
  21
-112.5
+132.5
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 195
 330
@@ -13613,19 +13605,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-4127.5
+4455.0
  20
-100.0
+132.5
  30
 0.0
+ 40
+5.0
+  1
+Unidades:
+  7
+ARIAL
  11
-4577.5
+4455.0
  21
-100.0
+132.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -13639,27 +13639,27 @@ MARCO
 100
 AcDbText
  10
-4137.5
+4495.0
  20
-85.0
+132.5
  30
 0.0
  40
-5.0
+5.5
   1
-Elaboró
+m (cotas en msnm)
   7
 ARIAL
  11
-4137.5
+4495.0
  21
-85.0
+132.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 197
 330
@@ -13669,27 +13669,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-4137.5
+4065.0
  20
-72.5
+120.0
  30
 0.0
- 40
-4.5
-  1
-Leonardo David Hernández Lozano
-  7
-ARIAL
  11
-4137.5
+4577.5
  21
-72.5
+120.0
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -13703,27 +13695,27 @@ MARCO
 100
 AcDbText
  10
-4137.5
+4075.0
  20
-62.5
+105.0
  30
 0.0
  40
-4.5
+4.75
   1
-(LDHL)
+Vo. Bo. del Cliente (M.I.C. Miguel Ángel Daza Merino): pendiente de revisión. TCT no firma por el Cliente.
   7
 ARIAL
  11
-4137.5
+4075.0
  21
-62.5
+105.0
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 199
 330
@@ -13733,27 +13725,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-4137.5
+4065.0
  20
-47.5
+97.5
  30
 0.0
- 40
-3.75
-  1
-Firma electrónica autorizada
-  7
-ARIAL
  11
-4137.5
+4577.5
  21
-47.5
+97.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -13767,21 +13751,21 @@ MARCO
 100
 AcDbText
  10
-4137.5
+4075.0
  20
-37.5
+85.0
  30
 0.0
  40
-3.75
+5.0
   1
-13/12/2026
+Elaboró
   7
 ARIAL
  11
-4137.5
+4075.0
  21
-37.5
+85.0
  31
 0.0
 100
@@ -13799,21 +13783,21 @@ MARCO
 100
 AcDbText
  10
-4247.5
+4075.0
  20
-85.0
+72.5
  30
 0.0
  40
-5.0
+4.5
   1
-Revisó N1
+Leonardo David Hernández Lozano
   7
 ARIAL
  11
-4247.5
+4075.0
  21
-85.0
+72.5
  31
 0.0
 100
@@ -13831,21 +13815,21 @@ MARCO
 100
 AcDbText
  10
-4247.5
+4075.0
  20
-72.5
+62.5
  30
 0.0
  40
 4.5
   1
-Iván Segura Romero
+(LDHL)
   7
 ARIAL
  11
-4247.5
+4075.0
  21
-72.5
+62.5
  31
 0.0
 100
@@ -13863,21 +13847,21 @@ MARCO
 100
 AcDbText
  10
-4247.5
+4075.0
  20
-62.5
+47.5
  30
 0.0
  40
-4.5
+3.75
   1
-(ISR)
+Firma electrónica autorizada
   7
 ARIAL
  11
-4247.5
+4075.0
  21
-62.5
+47.5
  31
 0.0
 100
@@ -13895,21 +13879,21 @@ MARCO
 100
 AcDbText
  10
-4247.5
+4075.0
  20
-47.5
+37.5
  30
 0.0
  40
 3.75
   1
-Firma electrónica autorizada
+13/12/2026
   7
 ARIAL
  11
-4247.5
+4075.0
  21
-47.5
+37.5
  31
 0.0
 100
@@ -13927,27 +13911,27 @@ MARCO
 100
 AcDbText
  10
-4247.5
+4200.0
  20
-37.5
+85.0
  30
 0.0
  40
-3.75
+5.0
   1
-13/12/2026
+Revisó N1
   7
 ARIAL
  11
-4247.5
+4200.0
  21
-37.5
+85.0
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 1A0
 330
@@ -13957,19 +13941,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-4242.5
+4200.0
  20
-25.0
+72.5
  30
 0.0
+ 40
+4.5
+  1
+Iván Segura Romero
+  7
+ARIAL
  11
-4242.5
+4200.0
  21
-100.0
+72.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -13983,21 +13975,21 @@ MARCO
 100
 AcDbText
  10
-4357.5
+4200.0
  20
-85.0
+62.5
  30
 0.0
  40
-5.0
+4.5
   1
-Revisó N2
+(ISR)
   7
 ARIAL
  11
-4357.5
+4200.0
  21
-85.0
+62.5
  31
 0.0
 100
@@ -14015,21 +14007,21 @@ MARCO
 100
 AcDbText
  10
-4357.5
+4200.0
  20
-72.5
+47.5
  30
 0.0
  40
-4.5
+3.75
   1
-Clara Monserrat Castillo Díaz
+Firma electrónica autorizada
   7
 ARIAL
  11
-4357.5
+4200.0
  21
-72.5
+47.5
  31
 0.0
 100
@@ -14047,27 +14039,27 @@ MARCO
 100
 AcDbText
  10
-4357.5
+4200.0
  20
-62.5
+37.5
  30
 0.0
  40
-4.5
+3.75
   1
-(CMCD)
+13/12/2026
   7
 ARIAL
  11
-4357.5
+4200.0
  21
-62.5
+37.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 1A4
 330
@@ -14077,27 +14069,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-4357.5
+4195.0
  20
-47.5
+25.0
  30
 0.0
- 40
-3.75
-  1
-Firma electrónica autorizada
-  7
-ARIAL
  11
-4357.5
+4195.0
  21
-47.5
+97.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -14111,27 +14095,27 @@ MARCO
 100
 AcDbText
  10
-4357.5
+4325.0
  20
-37.5
+85.0
  30
 0.0
  40
-3.75
+5.0
   1
-13/12/2026
+Revisó N2
   7
 ARIAL
  11
-4357.5
+4325.0
  21
-37.5
+85.0
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 1A6
 330
@@ -14141,19 +14125,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-4352.5
+4325.0
  20
-25.0
+72.5
  30
 0.0
+ 40
+4.5
+  1
+Clara Monserrat Castillo Díaz
+  7
+ARIAL
  11
-4352.5
+4325.0
  21
-100.0
+72.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -14167,21 +14159,21 @@ MARCO
 100
 AcDbText
  10
-4467.5
+4325.0
  20
-85.0
+62.5
  30
 0.0
  40
-5.0
+4.5
   1
-Aprobó N3
+(CMCD)
   7
 ARIAL
  11
-4467.5
+4325.0
  21
-85.0
+62.5
  31
 0.0
 100
@@ -14199,21 +14191,21 @@ MARCO
 100
 AcDbText
  10
-4467.5
+4325.0
  20
-72.5
+47.5
  30
 0.0
  40
-4.5
+3.75
   1
-Ana Karen Gayosso Cabrera
+Firma electrónica autorizada
   7
 ARIAL
  11
-4467.5
+4325.0
  21
-72.5
+47.5
  31
 0.0
 100
@@ -14231,27 +14223,27 @@ MARCO
 100
 AcDbText
  10
-4467.5
+4325.0
  20
-62.5
+37.5
  30
 0.0
  40
-4.5
+3.75
   1
-(AKGC)
+13/12/2026
   7
 ARIAL
  11
-4467.5
+4325.0
  21
-62.5
+37.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 1AA
 330
@@ -14261,27 +14253,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-4467.5
+4320.0
  20
-47.5
+25.0
  30
 0.0
- 40
-3.75
-  1
-Firma electrónica autorizada
-  7
-ARIAL
  11
-4467.5
+4320.0
  21
-47.5
+97.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -14295,27 +14279,27 @@ MARCO
 100
 AcDbText
  10
-4467.5
+4450.0
  20
-37.5
+85.0
  30
 0.0
  40
-3.75
+5.0
   1
-13/12/2026
+Aprobó N3
   7
 ARIAL
  11
-4467.5
+4450.0
  21
-37.5
+85.0
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 1AC
 330
@@ -14325,19 +14309,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-4462.5
+4450.0
  20
-25.0
+72.5
  30
 0.0
+ 40
+4.5
+  1
+Ana Karen Gayosso Cabrera
+  7
+ARIAL
  11
-4462.5
+4450.0
  21
-100.0
+72.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -14347,25 +14339,25 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-4127.5
+4450.0
  20
-282.5
+62.5
  30
 0.0
  40
-5.0
+4.5
   1
-Desvío provisional en el cruce de la barranca por camino existente durante el montaje de trabes.
+(AKGC)
   7
 ARIAL
  11
-4127.5
+4450.0
  21
-282.5
+62.5
  31
 0.0
 100
@@ -14379,25 +14371,25 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-4127.5
+4450.0
  20
-291.5
+47.5
  30
 0.0
  40
-5.0
+3.75
   1
-Banderero en cada frente; cierres por voladura máximo 30 min con aviso previo.
+Firma electrónica autorizada
   7
 ARIAL
  11
-4127.5
+4450.0
  21
-291.5
+47.5
  31
 0.0
 100
@@ -14411,33 +14403,57 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-4127.5
+4450.0
  20
-300.5
+37.5
  30
 0.0
  40
-5.0
+3.75
   1
-NOM-086-SCT2-2015. Velocidad en zona de obra 30 km/h (SRP-9).
+13/12/2026
   7
 ARIAL
  11
-4127.5
+4450.0
  21
-300.5
+37.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 1B0
+330
+17
+100
+AcDbEntity
+  8
+MARCO
+100
+AcDbLine
+ 10
+4445.0
+ 20
+25.0
+ 30
+0.0
+ 11
+4445.0
+ 21
+97.5
+ 31
+0.0
+  0
+TEXT
+  5
+1B1
 330
 17
 100
@@ -14447,9 +14463,105 @@ TEXTO
 100
 AcDbText
  10
-4127.5
+4065.0
  20
-312.0
+302.5
+ 30
+0.0
+ 40
+5.0
+  1
+Desvío provisional en el cruce de la barranca por camino existente durante el montaje de trabes.
+  7
+ARIAL
+ 11
+4065.0
+ 21
+302.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1B2
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+4065.0
+ 20
+311.5
+ 30
+0.0
+ 40
+5.0
+  1
+Banderero en cada frente; cierres por voladura máximo 30 min con aviso previo.
+  7
+ARIAL
+ 11
+4065.0
+ 21
+311.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1B3
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+4065.0
+ 20
+320.5
+ 30
+0.0
+ 40
+5.0
+  1
+NOM-086-SCT2-2023. Velocidad en zona de obra 30 km/h (SRP-9).
+  7
+ARIAL
+ 11
+4065.0
+ 21
+320.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+1B4
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+4065.0
+ 20
+332.0
  30
 0.0
  40
@@ -14459,9 +14571,9 @@ NOTAS
   7
 ARIAL
  11
-4127.5
+4065.0
  21
-312.0
+332.0
  31
 0.0
 100
@@ -14469,7 +14581,7 @@ AcDbText
   0
 TEXT
   5
-1B1
+1B5
 330
 17
 100
@@ -14501,7 +14613,7 @@ AcDbText
   0
 TEXT
   5
-1B2
+1B6
 330
 17
 100
@@ -14533,7 +14645,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-1B3
+1B7
 330
 17
 100
@@ -14989,7 +15101,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1B4
+1B8
 330
 17
 100
@@ -15445,7 +15557,7 @@ AcDbPolyline
   0
 LINE
   5
-1B5
+1B9
 330
 17
 100
@@ -15469,7 +15581,7 @@ AcDbLine
   0
 LINE
   5
-1B6
+1BA
 330
 17
 100
@@ -15493,7 +15605,7 @@ AcDbLine
   0
 TEXT
   5
-1B7
+1BB
 330
 17
 100
@@ -15529,7 +15641,7 @@ AcDbText
   0
 LINE
   5
-1B8
+1BC
 330
 17
 100
@@ -15553,7 +15665,7 @@ AcDbLine
   0
 TEXT
   5
-1B9
+1BD
 330
 17
 100
@@ -15589,7 +15701,7 @@ AcDbText
   0
 LINE
   5
-1BA
+1BE
 330
 17
 100
@@ -15613,7 +15725,7 @@ AcDbLine
   0
 TEXT
   5
-1BB
+1BF
 330
 17
 100
@@ -15649,7 +15761,7 @@ AcDbText
   0
 LINE
   5
-1BC
+1C0
 330
 17
 100
@@ -15673,7 +15785,7 @@ AcDbLine
   0
 TEXT
   5
-1BD
+1C1
 330
 17
 100
@@ -15709,7 +15821,7 @@ AcDbText
   0
 LINE
   5
-1BE
+1C2
 330
 17
 100
@@ -15733,7 +15845,7 @@ AcDbLine
   0
 TEXT
   5
-1BF
+1C3
 330
 17
 100
@@ -15769,7 +15881,7 @@ AcDbText
   0
 LINE
   5
-1C0
+1C4
 330
 17
 100
@@ -15793,7 +15905,7 @@ AcDbLine
   0
 TEXT
   5
-1C1
+1C5
 330
 17
 100
@@ -15829,7 +15941,7 @@ AcDbText
   0
 LINE
   5
-1C2
+1C6
 330
 17
 100
@@ -15853,7 +15965,7 @@ AcDbLine
   0
 TEXT
   5
-1C3
+1C7
 330
 17
 100
@@ -15889,7 +16001,7 @@ AcDbText
   0
 LINE
   5
-1C4
+1C8
 330
 17
 100
@@ -15913,7 +16025,7 @@ AcDbLine
   0
 TEXT
   5
-1C5
+1C9
 330
 17
 100
@@ -15949,7 +16061,7 @@ AcDbText
   0
 LINE
   5
-1C6
+1CA
 330
 17
 100
@@ -15973,7 +16085,7 @@ AcDbLine
   0
 TEXT
   5
-1C7
+1CB
 330
 17
 100
@@ -16009,7 +16121,7 @@ AcDbText
   0
 LINE
   5
-1C8
+1CC
 330
 17
 100
@@ -16033,7 +16145,7 @@ AcDbLine
   0
 TEXT
   5
-1C9
+1CD
 330
 17
 100
@@ -16069,7 +16181,7 @@ AcDbText
   0
 LINE
   5
-1CA
+1CE
 330
 17
 100
@@ -16093,7 +16205,7 @@ AcDbLine
   0
 TEXT
   5
-1CB
+1CF
 330
 17
 100
@@ -16129,7 +16241,7 @@ AcDbText
   0
 LINE
   5
-1CC
+1D0
 330
 17
 100
@@ -16153,7 +16265,7 @@ AcDbLine
   0
 TEXT
   5
-1CD
+1D1
 330
 17
 100
@@ -16189,7 +16301,7 @@ AcDbText
   0
 LINE
   5
-1CE
+1D2
 330
 17
 100
@@ -16213,7 +16325,7 @@ AcDbLine
   0
 TEXT
   5
-1CF
+1D3
 330
 17
 100
@@ -16249,7 +16361,7 @@ AcDbText
   0
 LINE
   5
-1D0
+1D4
 330
 17
 100
@@ -16273,7 +16385,7 @@ AcDbLine
   0
 TEXT
   5
-1D1
+1D5
 330
 17
 100
@@ -16309,7 +16421,7 @@ AcDbText
   0
 LINE
   5
-1D2
+1D6
 330
 17
 100
@@ -16333,7 +16445,7 @@ AcDbLine
   0
 TEXT
   5
-1D3
+1D7
 330
 17
 100
@@ -16369,7 +16481,7 @@ AcDbText
   0
 LINE
   5
-1D4
+1D8
 330
 17
 100
@@ -16393,7 +16505,7 @@ AcDbLine
   0
 TEXT
   5
-1D5
+1D9
 330
 17
 100
@@ -16429,7 +16541,7 @@ AcDbText
   0
 LINE
   5
-1D6
+1DA
 330
 17
 100
@@ -16453,7 +16565,7 @@ AcDbLine
   0
 TEXT
   5
-1D7
+1DB
 330
 17
 100
@@ -16489,7 +16601,7 @@ AcDbText
   0
 LINE
   5
-1D8
+1DC
 330
 17
 100
@@ -16513,7 +16625,7 @@ AcDbLine
   0
 TEXT
   5
-1D9
+1DD
 330
 17
 100
@@ -16549,7 +16661,7 @@ AcDbText
   0
 LINE
   5
-1DA
+1DE
 330
 17
 100
@@ -16573,7 +16685,7 @@ AcDbLine
   0
 TEXT
   5
-1DB
+1DF
 330
 17
 100
@@ -16609,7 +16721,7 @@ AcDbText
   0
 LINE
   5
-1DC
+1E0
 330
 17
 100
@@ -16633,7 +16745,7 @@ AcDbLine
   0
 TEXT
   5
-1DD
+1E1
 330
 17
 100
@@ -16669,7 +16781,7 @@ AcDbText
   0
 LINE
   5
-1DE
+1E2
 330
 17
 100
@@ -16693,7 +16805,7 @@ AcDbLine
   0
 TEXT
   5
-1DF
+1E3
 330
 17
 100
@@ -16729,7 +16841,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-1E0
+1E4
 330
 17
 100
@@ -16755,7 +16867,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E1
+1E5
 330
 17
 100
@@ -16781,7 +16893,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E2
+1E6
 330
 17
 100
@@ -16807,7 +16919,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E3
+1E7
 330
 17
 100
@@ -16833,7 +16945,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E4
+1E8
 330
 17
 100
@@ -16859,7 +16971,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E5
+1E9
 330
 17
 100
@@ -16885,7 +16997,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E6
+1EA
 330
 17
 100
@@ -16911,7 +17023,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E7
+1EB
 330
 17
 100
@@ -16937,7 +17049,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E8
+1EC
 330
 17
 100
@@ -16963,7 +17075,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1E9
+1ED
 330
 17
 100
@@ -16989,7 +17101,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1EA
+1EE
 330
 17
 100
@@ -17015,7 +17127,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1EB
+1EF
 330
 17
 100
@@ -17041,7 +17153,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1EC
+1F0
 330
 17
 100
@@ -17067,7 +17179,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1ED
+1F1
 330
 17
 100
@@ -17093,7 +17205,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1EE
+1F2
 330
 17
 100
@@ -17119,7 +17231,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1EF
+1F3
 330
 17
 100
@@ -17145,7 +17257,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F0
+1F4
 330
 17
 100
@@ -17171,7 +17283,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F1
+1F5
 330
 17
 100
@@ -17197,7 +17309,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F2
+1F6
 330
 17
 100
@@ -17223,7 +17335,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F3
+1F7
 330
 17
 100
@@ -17249,7 +17361,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F4
+1F8
 330
 17
 100
@@ -17275,7 +17387,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F5
+1F9
 330
 17
 100
@@ -17301,7 +17413,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F6
+1FA
 330
 17
 100
@@ -17327,7 +17439,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F7
+1FB
 330
 17
 100
@@ -17353,7 +17465,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F8
+1FC
 330
 17
 100
@@ -17379,7 +17491,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F9
+1FD
 330
 17
 100
@@ -17405,7 +17517,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1FA
+1FE
 330
 17
 100
@@ -17431,7 +17543,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1FB
+1FF
 330
 17
 100
@@ -17457,7 +17569,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1FC
+200
 330
 17
 100
@@ -17483,7 +17595,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1FD
+201
 330
 17
 100
@@ -17509,134 +17621,6 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1FE
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3140.0
- 20
-948.0
- 10
-3160.0
- 20
-948.0
- 10
-3160.0
- 20
-954.0
- 10
-3140.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-1FF
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3160.0
- 20
-948.0
- 10
-3180.0
- 20
-948.0
- 10
-3180.0
- 20
-954.0
- 10
-3160.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-200
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3180.0
- 20
-948.0
- 10
-3200.0
- 20
-948.0
- 10
-3200.0
- 20
-954.0
- 10
-3180.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-201
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3200.0
- 20
-948.0
- 10
-3220.0
- 20
-948.0
- 10
-3220.0
- 20
-954.0
- 10
-3200.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
 202
 330
 17
@@ -17651,19 +17635,19 @@ AcDbPolyline
  70
 1
  10
-3220.0
+3140.0
  20
 948.0
  10
-3240.0
+3160.0
  20
 948.0
  10
-3240.0
+3160.0
  20
 954.0
  10
-3220.0
+3140.0
  20
 954.0
   0
@@ -17683,19 +17667,19 @@ AcDbPolyline
  70
 1
  10
-3240.0
+3160.0
  20
 948.0
  10
-3260.0
+3180.0
  20
 948.0
  10
-3260.0
+3180.0
  20
 954.0
  10
-3240.0
+3160.0
  20
 954.0
   0
@@ -17715,19 +17699,19 @@ AcDbPolyline
  70
 1
  10
-3260.0
+3180.0
  20
 948.0
  10
-3270.0
+3200.0
  20
 948.0
  10
-3270.0
+3200.0
  20
 954.0
  10
-3260.0
+3180.0
  20
 954.0
   0
@@ -17747,19 +17731,19 @@ AcDbPolyline
  70
 1
  10
-3270.0
+3200.0
  20
 948.0
  10
-3280.0
+3220.0
  20
 948.0
  10
-3280.0
+3220.0
  20
 954.0
  10
-3270.0
+3200.0
  20
 954.0
   0
@@ -17779,6 +17763,134 @@ AcDbPolyline
  70
 1
  10
+3220.0
+ 20
+948.0
+ 10
+3240.0
+ 20
+948.0
+ 10
+3240.0
+ 20
+954.0
+ 10
+3220.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+207
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+3240.0
+ 20
+948.0
+ 10
+3260.0
+ 20
+948.0
+ 10
+3260.0
+ 20
+954.0
+ 10
+3240.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+208
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+3260.0
+ 20
+948.0
+ 10
+3270.0
+ 20
+948.0
+ 10
+3270.0
+ 20
+954.0
+ 10
+3260.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+209
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+3270.0
+ 20
+948.0
+ 10
+3280.0
+ 20
+948.0
+ 10
+3280.0
+ 20
+954.0
+ 10
+3270.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+20A
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
 3280.0
  20
 948.0
@@ -17797,7 +17909,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-207
+20B
 330
 17
 100
@@ -17829,7 +17941,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-208
+20C
 330
 17
 100
@@ -17850,110 +17962,6 @@ AcDbPolyline
 951.0
  10
 3320.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-209
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3320.0
- 20
-951.0
- 10
-3340.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-20A
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3340.0
- 20
-951.0
- 10
-3360.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-20B
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3360.0
- 20
-951.0
- 10
-3380.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-20C
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3380.0
- 20
-951.0
- 10
-3400.0
  20
 951.0
   0
@@ -17975,11 +17983,11 @@ AcDbPolyline
  43
 6.0
  10
-3400.0
+3320.0
  20
 951.0
  10
-3420.0
+3340.0
  20
 951.0
   0
@@ -18001,145 +18009,17 @@ AcDbPolyline
  43
 6.0
  10
-3420.0
+3340.0
  20
 951.0
  10
-3440.0
+3360.0
  20
 951.0
   0
 LWPOLYLINE
   5
 20F
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3440.0
- 20
-948.0
- 10
-3460.0
- 20
-948.0
- 10
-3460.0
- 20
-954.0
- 10
-3440.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-210
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3460.0
- 20
-948.0
- 10
-3480.0
- 20
-948.0
- 10
-3480.0
- 20
-954.0
- 10
-3460.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-211
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3480.0
- 20
-948.0
- 10
-3500.0
- 20
-948.0
- 10
-3500.0
- 20
-954.0
- 10
-3480.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-212
-330
-17
-100
-AcDbEntity
-  8
-PAVIMENTO
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-3500.0
- 20
-948.0
- 10
-3520.0
- 20
-948.0
- 10
-3520.0
- 20
-954.0
- 10
-3500.0
- 20
-954.0
-  0
-LWPOLYLINE
-  5
-213
 330
 17
 100
@@ -18155,13 +18035,123 @@ AcDbPolyline
  43
 6.0
  10
-3520.0
+3360.0
  20
 951.0
  10
-3540.0
+3380.0
  20
 951.0
+  0
+LWPOLYLINE
+  5
+210
+330
+17
+100
+AcDbEntity
+  8
+DDV
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+6.0
+ 10
+3380.0
+ 20
+951.0
+ 10
+3400.0
+ 20
+951.0
+  0
+LWPOLYLINE
+  5
+211
+330
+17
+100
+AcDbEntity
+  8
+DDV
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+6.0
+ 10
+3400.0
+ 20
+951.0
+ 10
+3420.0
+ 20
+951.0
+  0
+LWPOLYLINE
+  5
+212
+330
+17
+100
+AcDbEntity
+  8
+DDV
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+6.0
+ 10
+3420.0
+ 20
+951.0
+ 10
+3440.0
+ 20
+951.0
+  0
+LWPOLYLINE
+  5
+213
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+3440.0
+ 20
+948.0
+ 10
+3460.0
+ 20
+948.0
+ 10
+3460.0
+ 20
+954.0
+ 10
+3440.0
+ 20
+954.0
   0
 LWPOLYLINE
   5
@@ -18179,19 +18169,19 @@ AcDbPolyline
  70
 1
  10
-3540.0
+3460.0
  20
 948.0
  10
-3560.0
+3480.0
  20
 948.0
  10
-3560.0
+3480.0
  20
 954.0
  10
-3540.0
+3460.0
  20
 954.0
   0
@@ -18211,19 +18201,19 @@ AcDbPolyline
  70
 1
  10
-3560.0
+3480.0
  20
 948.0
  10
-3570.0
+3500.0
  20
 948.0
  10
-3570.0
+3500.0
  20
 954.0
  10
-3560.0
+3480.0
  20
 954.0
   0
@@ -18243,19 +18233,19 @@ AcDbPolyline
  70
 1
  10
-3570.0
+3500.0
  20
 948.0
  10
-3580.0
+3520.0
  20
 948.0
  10
-3580.0
+3520.0
  20
 954.0
  10
-3570.0
+3500.0
  20
 954.0
   0
@@ -18267,29 +18257,23 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-PAVIMENTO
+DDV
 100
 AcDbPolyline
  90
-4
+2
  70
-1
+0
+ 43
+6.0
  10
-3580.0
+3520.0
  20
-948.0
+951.0
  10
-3600.0
+3540.0
  20
-948.0
- 10
-3600.0
- 20
-954.0
- 10
-3580.0
- 20
-954.0
+951.0
   0
 LWPOLYLINE
   5
@@ -18307,19 +18291,19 @@ AcDbPolyline
  70
 1
  10
-3600.0
+3540.0
  20
 948.0
  10
-3610.0
+3560.0
  20
 948.0
  10
-3610.0
+3560.0
  20
 954.0
  10
-3600.0
+3540.0
  20
 954.0
   0
@@ -18339,19 +18323,19 @@ AcDbPolyline
  70
 1
  10
-3610.0
+3560.0
  20
 948.0
  10
-3620.0
+3570.0
  20
 948.0
  10
-3620.0
+3570.0
  20
 954.0
  10
-3610.0
+3560.0
  20
 954.0
   0
@@ -18371,19 +18355,19 @@ AcDbPolyline
  70
 1
  10
-3620.0
+3570.0
  20
 948.0
  10
-3640.0
+3580.0
  20
 948.0
  10
-3640.0
+3580.0
  20
 954.0
  10
-3620.0
+3570.0
  20
 954.0
   0
@@ -18403,6 +18387,134 @@ AcDbPolyline
  70
 1
  10
+3580.0
+ 20
+948.0
+ 10
+3600.0
+ 20
+948.0
+ 10
+3600.0
+ 20
+954.0
+ 10
+3580.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+21C
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+3600.0
+ 20
+948.0
+ 10
+3610.0
+ 20
+948.0
+ 10
+3610.0
+ 20
+954.0
+ 10
+3600.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+21D
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+3610.0
+ 20
+948.0
+ 10
+3620.0
+ 20
+948.0
+ 10
+3620.0
+ 20
+954.0
+ 10
+3610.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+21E
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+3620.0
+ 20
+948.0
+ 10
+3640.0
+ 20
+948.0
+ 10
+3640.0
+ 20
+954.0
+ 10
+3620.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+21F
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
 3640.0
  20
 948.0
@@ -18421,7 +18533,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-21C
+220
 330
 17
 100
@@ -18453,7 +18565,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-21D
+221
 330
 17
 100
@@ -18474,110 +18586,6 @@ AcDbPolyline
 951.0
  10
 3700.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-21E
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3700.0
- 20
-951.0
- 10
-3720.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-21F
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3720.0
- 20
-951.0
- 10
-3740.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-220
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3740.0
- 20
-951.0
- 10
-3760.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-221
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-3760.0
- 20
-951.0
- 10
-3780.0
  20
 951.0
   0
@@ -18599,11 +18607,11 @@ AcDbPolyline
  43
 6.0
  10
-3780.0
+3700.0
  20
 951.0
  10
-3800.0
+3720.0
  20
 951.0
   0
@@ -18625,11 +18633,11 @@ AcDbPolyline
  43
 6.0
  10
-3800.0
+3720.0
  20
 951.0
  10
-3820.0
+3740.0
  20
 951.0
   0
@@ -18651,11 +18659,11 @@ AcDbPolyline
  43
 6.0
  10
-3820.0
+3740.0
  20
 951.0
  10
-3840.0
+3760.0
  20
 951.0
   0
@@ -18677,11 +18685,11 @@ AcDbPolyline
  43
 6.0
  10
-3840.0
+3760.0
  20
 951.0
  10
-3860.0
+3780.0
  20
 951.0
   0
@@ -18703,11 +18711,11 @@ AcDbPolyline
  43
 6.0
  10
-3860.0
+3780.0
  20
 951.0
  10
-3870.0
+3800.0
  20
 951.0
   0
@@ -18729,11 +18737,11 @@ AcDbPolyline
  43
 6.0
  10
-3870.0
+3800.0
  20
 951.0
  10
-3880.0
+3820.0
  20
 951.0
   0
@@ -18755,11 +18763,11 @@ AcDbPolyline
  43
 6.0
  10
-3880.0
+3820.0
  20
 951.0
  10
-3900.0
+3840.0
  20
 951.0
   0
@@ -18781,11 +18789,11 @@ AcDbPolyline
  43
 6.0
  10
-3900.0
+3840.0
  20
 951.0
  10
-3910.0
+3860.0
  20
 951.0
   0
@@ -18807,11 +18815,11 @@ AcDbPolyline
  43
 6.0
  10
-3910.0
+3860.0
  20
 951.0
  10
-3920.0
+3870.0
  20
 951.0
   0
@@ -18833,11 +18841,11 @@ AcDbPolyline
  43
 6.0
  10
-3920.0
+3870.0
  20
 951.0
  10
-3940.0
+3880.0
  20
 951.0
   0
@@ -18859,11 +18867,11 @@ AcDbPolyline
  43
 6.0
  10
-3940.0
+3880.0
  20
 951.0
  10
-3960.0
+3900.0
  20
 951.0
   0
@@ -18875,29 +18883,23 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-PAVIMENTO
+DDV
 100
 AcDbPolyline
  90
-4
+2
  70
-1
+0
+ 43
+6.0
  10
-3960.0
+3900.0
  20
-948.0
+951.0
  10
-3980.0
+3910.0
  20
-948.0
- 10
-3980.0
- 20
-954.0
- 10
-3960.0
- 20
-954.0
+951.0
   0
 LWPOLYLINE
   5
@@ -18907,29 +18909,23 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-PAVIMENTO
+DDV
 100
 AcDbPolyline
  90
-4
+2
  70
-1
+0
+ 43
+6.0
  10
-3980.0
+3910.0
  20
-948.0
+951.0
  10
-4000.0
+3920.0
  20
-948.0
- 10
-4000.0
- 20
-954.0
- 10
-3980.0
- 20
-954.0
+951.0
   0
 LWPOLYLINE
   5
@@ -18939,29 +18935,23 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-PAVIMENTO
+DDV
 100
 AcDbPolyline
  90
-4
+2
  70
-1
+0
+ 43
+6.0
  10
-4000.0
+3920.0
  20
-948.0
+951.0
  10
-4020.0
+3940.0
  20
-948.0
- 10
-4020.0
- 20
-954.0
- 10
-4000.0
- 20
-954.0
+951.0
   0
 LWPOLYLINE
   5
@@ -18971,29 +18961,23 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-PAVIMENTO
+DDV
 100
 AcDbPolyline
  90
-4
+2
  70
-1
+0
+ 43
+6.0
  10
-4020.0
+3940.0
  20
-948.0
+951.0
  10
-4040.0
+3960.0
  20
-948.0
- 10
-4040.0
- 20
-954.0
- 10
-4020.0
- 20
-954.0
+951.0
   0
 LWPOLYLINE
   5
@@ -19011,19 +18995,19 @@ AcDbPolyline
  70
 1
  10
-4040.0
+3960.0
  20
 948.0
  10
-4060.0
+3980.0
  20
 948.0
  10
-4060.0
+3980.0
  20
 954.0
  10
-4040.0
+3960.0
  20
 954.0
   0
@@ -19043,19 +19027,19 @@ AcDbPolyline
  70
 1
  10
-4060.0
+3980.0
  20
 948.0
  10
-4080.0
+4000.0
  20
 948.0
  10
-4080.0
+4000.0
  20
 954.0
  10
-4060.0
+3980.0
  20
 954.0
   0
@@ -19075,19 +19059,19 @@ AcDbPolyline
  70
 1
  10
-4080.0
+4000.0
  20
 948.0
  10
-4100.0
+4020.0
  20
 948.0
  10
-4100.0
+4020.0
  20
 954.0
  10
-4080.0
+4000.0
  20
 954.0
   0
@@ -19107,19 +19091,19 @@ AcDbPolyline
  70
 1
  10
-4100.0
+4020.0
  20
 948.0
  10
-4120.0
+4040.0
  20
 948.0
  10
-4120.0
+4040.0
  20
 954.0
  10
-4100.0
+4020.0
  20
 954.0
   0
@@ -19139,19 +19123,19 @@ AcDbPolyline
  70
 1
  10
-4120.0
+4040.0
  20
 948.0
  10
-4140.0
+4060.0
  20
 948.0
  10
-4140.0
+4060.0
  20
 954.0
  10
-4120.0
+4040.0
  20
 954.0
   0
@@ -19171,6 +19155,134 @@ AcDbPolyline
  70
 1
  10
+4060.0
+ 20
+948.0
+ 10
+4080.0
+ 20
+948.0
+ 10
+4080.0
+ 20
+954.0
+ 10
+4060.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+237
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+4080.0
+ 20
+948.0
+ 10
+4100.0
+ 20
+948.0
+ 10
+4100.0
+ 20
+954.0
+ 10
+4080.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+238
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+4100.0
+ 20
+948.0
+ 10
+4120.0
+ 20
+948.0
+ 10
+4120.0
+ 20
+954.0
+ 10
+4100.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+239
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+4120.0
+ 20
+948.0
+ 10
+4140.0
+ 20
+948.0
+ 10
+4140.0
+ 20
+954.0
+ 10
+4120.0
+ 20
+954.0
+  0
+LWPOLYLINE
+  5
+23A
+330
+17
+100
+AcDbEntity
+  8
+PAVIMENTO
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
 4140.0
  20
 948.0
@@ -19189,7 +19301,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-237
+23B
 330
 17
 100
@@ -19221,7 +19333,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-238
+23C
 330
 17
 100
@@ -19242,110 +19354,6 @@ AcDbPolyline
 951.0
  10
 4180.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-239
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-4180.0
- 20
-951.0
- 10
-4200.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-23A
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-4200.0
- 20
-951.0
- 10
-4210.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-23B
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-4210.0
- 20
-951.0
- 10
-4220.0
- 20
-951.0
-  0
-LWPOLYLINE
-  5
-23C
-330
-17
-100
-AcDbEntity
-  8
-DDV
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 43
-6.0
- 10
-4220.0
- 20
-951.0
- 10
-4240.0
  20
 951.0
   0
@@ -19367,11 +19375,11 @@ AcDbPolyline
  43
 6.0
  10
-4240.0
+4180.0
  20
 951.0
  10
-4260.0
+4200.0
  20
 951.0
   0
@@ -19393,11 +19401,11 @@ AcDbPolyline
  43
 6.0
  10
-4260.0
+4200.0
  20
 951.0
  10
-4280.0
+4210.0
  20
 951.0
   0
@@ -19419,11 +19427,11 @@ AcDbPolyline
  43
 6.0
  10
-4280.0
+4210.0
  20
 951.0
  10
-4300.0
+4220.0
  20
 951.0
   0
@@ -19445,11 +19453,11 @@ AcDbPolyline
  43
 6.0
  10
-4300.0
+4220.0
  20
 951.0
  10
-4320.0
+4240.0
  20
 951.0
   0
@@ -19471,11 +19479,11 @@ AcDbPolyline
  43
 6.0
  10
-4320.0
+4240.0
  20
 951.0
  10
-4340.0
+4260.0
  20
 951.0
   0
@@ -19497,11 +19505,11 @@ AcDbPolyline
  43
 6.0
  10
-4340.0
+4260.0
  20
 951.0
  10
-4360.0
+4280.0
  20
 951.0
   0
@@ -19523,11 +19531,11 @@ AcDbPolyline
  43
 6.0
  10
-4360.0
+4280.0
  20
 951.0
  10
-4380.0
+4300.0
  20
 951.0
   0
@@ -19549,11 +19557,11 @@ AcDbPolyline
  43
 6.0
  10
-4380.0
+4300.0
  20
 951.0
  10
-4400.0
+4320.0
  20
 951.0
   0
@@ -19575,11 +19583,11 @@ AcDbPolyline
  43
 6.0
  10
-4400.0
+4320.0
  20
 951.0
  10
-4420.0
+4340.0
  20
 951.0
   0
@@ -19601,11 +19609,11 @@ AcDbPolyline
  43
 6.0
  10
-4420.0
+4340.0
  20
 951.0
  10
-4440.0
+4360.0
  20
 951.0
   0
@@ -19627,11 +19635,11 @@ AcDbPolyline
  43
 6.0
  10
-4440.0
+4360.0
  20
 951.0
  10
-4460.0
+4380.0
  20
 951.0
   0
@@ -19653,11 +19661,11 @@ AcDbPolyline
  43
 6.0
  10
-4460.0
+4380.0
  20
 951.0
  10
-4480.0
+4400.0
  20
 951.0
   0
@@ -19679,6 +19687,110 @@ AcDbPolyline
  43
 6.0
  10
+4400.0
+ 20
+951.0
+ 10
+4420.0
+ 20
+951.0
+  0
+LWPOLYLINE
+  5
+24A
+330
+17
+100
+AcDbEntity
+  8
+DDV
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+6.0
+ 10
+4420.0
+ 20
+951.0
+ 10
+4440.0
+ 20
+951.0
+  0
+LWPOLYLINE
+  5
+24B
+330
+17
+100
+AcDbEntity
+  8
+DDV
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+6.0
+ 10
+4440.0
+ 20
+951.0
+ 10
+4460.0
+ 20
+951.0
+  0
+LWPOLYLINE
+  5
+24C
+330
+17
+100
+AcDbEntity
+  8
+DDV
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+6.0
+ 10
+4460.0
+ 20
+951.0
+ 10
+4480.0
+ 20
+951.0
+  0
+LWPOLYLINE
+  5
+24D
+330
+17
+100
+AcDbEntity
+  8
+DDV
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+6.0
+ 10
 4480.0
  20
 951.0
@@ -19689,7 +19801,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-24A
+24E
 330
 17
 100
@@ -19715,7 +19827,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-24B
+24F
 330
 17
 100
@@ -19747,7 +19859,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-24C
+250
 330
 17
 100
@@ -19779,7 +19891,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-24D
+251
 330
 17
 100
@@ -19805,7 +19917,7 @@ AcDbPolyline
   0
 TEXT
   5
-24E
+252
 330
 17
 100
@@ -19837,7 +19949,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-24F
+253
 330
 17
 100
@@ -19863,7 +19975,7 @@ AcDbPolyline
   0
 TEXT
   5
-250
+254
 330
 17
 100
@@ -19895,7 +20007,7 @@ AcDbText
   0
 LINE
   5
-251
+255
 330
 17
 100
@@ -19919,7 +20031,7 @@ AcDbLine
   0
 CIRCLE
   5
-252
+256
 330
 17
 100
@@ -19939,7 +20051,7 @@ AcDbCircle
   0
 TEXT
   5
-253
+257
 330
 17
 100
@@ -19973,7 +20085,7 @@ AcDbText
   0
 LINE
   5
-254
+258
 330
 17
 100
@@ -19997,7 +20109,7 @@ AcDbLine
   0
 CIRCLE
   5
-255
+259
 330
 17
 100
@@ -20017,7 +20129,7 @@ AcDbCircle
   0
 TEXT
   5
-256
+25A
 330
 17
 100
@@ -20051,7 +20163,7 @@ AcDbText
   0
 LINE
   5
-257
+25B
 330
 17
 100
@@ -20075,7 +20187,7 @@ AcDbLine
   0
 CIRCLE
   5
-258
+25C
 330
 17
 100
@@ -20095,7 +20207,7 @@ AcDbCircle
   0
 TEXT
   5
-259
+25D
 330
 17
 100
@@ -21217,7 +21329,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-25C
+260
   0
 DICTIONARYVAR
   5
@@ -21229,7 +21341,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-13T22:22:28.240423+00:00
+1.4.5 @ 2026-12-14T23:55:28.414628+00:00
   0
 VISUALSTYLE
   5
@@ -27783,7 +27895,7 @@ strokes_ogs.tif
   0
 DICTIONARYVAR
   5
-25C
+260
 330
 2D
 100
@@ -27791,7 +27903,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-13T22:22:28.255515+00:00
+1.4.5 @ 2026-12-14T23:55:28.426742+00:00
   0
 ENDSEC
   0

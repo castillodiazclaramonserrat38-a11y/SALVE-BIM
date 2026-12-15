@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461388.943587963
+2461389.9967824076
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461388.943587963
+2461389.9967824076
   9
 $TDUUPDATE
  40
@@ -553,7 +553,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-132
+13A
   9
 $SURFTAB1
  70
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{A5F539E7-317A-4AC0-B7DE-DA30228B852D}
+{777C7758-F046-444A-8ADA-32216F4E47B9}
   9
 $VERSIONGUID
   2
-{B0FC4FC1-E311-4054-A69D-35B1564EED8E}
+{D8BFB218-C38F-4ABB-A7BE-79E062915A1D}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -3453,7 +3453,7 @@ ACAD
   0
 APPID
   5
-12F
+137
 330
 3
 100
@@ -3467,7 +3467,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-130
+138
 330
 3
 100
@@ -5661,7 +5661,7 @@ AcDbPolyline
  43
 0.175
  10
-325.5
+313.0
  20
 5.0
  10
@@ -5671,11 +5671,11 @@ AcDbPolyline
  10
 415.5
  20
-52.5
+56.5
  10
-325.5
+313.0
  20
-52.5
+56.5
   0
 TEXT
   5
@@ -5689,21 +5689,21 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-45.5
+49.5
  30
 0.0
  40
-2.1
+1.9
   1
 TERRACERÍAS Y CAMINOS TLAXCALTECAS, S.A. DE C.V. (TCT)
   7
 ARIAL
  11
-327.5
+315.0
  21
-45.5
+49.5
  31
 0.0
 100
@@ -5721,9 +5721,9 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-42.0
+46.0
  30
 0.0
  40
@@ -5733,9 +5733,9 @@ Proyecto Ejecutivo CAR01 · Carretera San Nicolás / Fco. I. Madero – Sanctór
   7
 ARIAL
  11
-327.5
+315.0
  21
-42.0
+46.0
  31
 0.0
 100
@@ -5753,9 +5753,9 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-39.5
+43.5
  30
 0.0
  40
@@ -5765,9 +5765,9 @@ Cliente: M.I.C. Miguel Ángel Daza Merino · Camino tipo D · Vp 40 km/h · L = 
   7
 ARIAL
  11
-327.5
+315.0
  21
-39.5
+43.5
  31
 0.0
 100
@@ -5785,15 +5785,15 @@ MARCO
 100
 AcDbLine
  10
-325.5
+313.0
  20
-37.5
+41.5
  30
 0.0
  11
 415.5
  21
-37.5
+41.5
  31
 0.0
   0
@@ -5809,9 +5809,9 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-34.0
+38.0
  30
 0.0
  40
@@ -5821,9 +5821,9 @@ ENTRONQUES EN FCO. I. MADERO Y SANCTÓRUM
   7
 ARIAL
  11
-327.5
+315.0
  21
-34.0
+38.0
  31
 0.0
 100
@@ -5841,9 +5841,9 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-31.0
+35.0
  30
 0.0
  40
@@ -5853,9 +5853,9 @@ Fco. I. Madero (0+000.00) · Esc. 1:500
   7
 ARIAL
  11
-327.5
+315.0
  21
-31.0
+35.0
  31
 0.0
 100
@@ -5873,15 +5873,15 @@ MARCO
 100
 AcDbLine
  10
-325.5
+313.0
  20
-29.0
+33.0
  30
 0.0
  11
 415.5
  21
-29.0
+33.0
  31
 0.0
   0
@@ -5897,9 +5897,9 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-26.0
+30.0
  30
 0.0
  40
@@ -5909,9 +5909,9 @@ Clave:
   7
 ARIAL
  11
-327.5
+315.0
  21
-26.0
+30.0
  31
 0.0
 100
@@ -5929,9 +5929,9 @@ MARCO
 100
 AcDbText
  10
-336.0
+321.5
  20
-26.0
+30.0
  30
 0.0
  40
@@ -5941,9 +5941,9 @@ CAR01-TCT-TR01-PLA-GEO-004-R01-R01
   7
 ARIAL
  11
-336.0
+321.5
  21
-26.0
+30.0
  31
 0.0
 100
@@ -5961,9 +5961,9 @@ MARCO
 100
 AcDbText
  10
-357.5
+360.0
  20
-26.0
+30.0
  30
 0.0
  40
@@ -5973,9 +5973,9 @@ Hoja:
   7
 ARIAL
  11
-357.5
+360.0
  21
-26.0
+30.0
  31
 0.0
 100
@@ -5993,9 +5993,9 @@ MARCO
 100
 AcDbText
  10
-366.0
+370.5
  20
-26.0
+30.0
  30
 0.0
  40
@@ -6005,9 +6005,9 @@ AcDbText
   7
 ARIAL
  11
-366.0
+370.5
  21
-26.0
+30.0
  31
 0.0
 100
@@ -6025,9 +6025,9 @@ MARCO
 100
 AcDbText
  10
-387.5
+391.0
  20
-26.0
+30.0
  30
 0.0
  40
@@ -6037,9 +6037,9 @@ Escala:
   7
 ARIAL
  11
-387.5
+391.0
  21
-26.0
+30.0
  31
 0.0
 100
@@ -6057,9 +6057,9 @@ MARCO
 100
 AcDbText
  10
-396.0
+399.0
  20
-26.0
+30.0
  30
 0.0
  40
@@ -6069,9 +6069,9 @@ AcDbText
   7
 ARIAL
  11
-396.0
+399.0
  21
-26.0
+30.0
  31
 0.0
 100
@@ -6089,9 +6089,9 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-22.5
+26.5
  30
 0.0
  40
@@ -6101,9 +6101,9 @@ Fecha:
   7
 ARIAL
  11
-327.5
+315.0
  21
-22.5
+26.5
  31
 0.0
 100
@@ -6121,9 +6121,9 @@ MARCO
 100
 AcDbText
  10
-336.0
+321.5
  20
-22.5
+26.5
  30
 0.0
  40
@@ -6133,9 +6133,9 @@ AcDbText
   7
 ARIAL
  11
-336.0
+321.5
  21
-22.5
+26.5
  31
 0.0
 100
@@ -6153,9 +6153,9 @@ MARCO
 100
 AcDbText
  10
-357.5
+360.0
  20
-22.5
+26.5
  30
 0.0
  40
@@ -6165,9 +6165,9 @@ Estado CDE:
   7
 ARIAL
  11
-357.5
+360.0
  21
-22.5
+26.5
  31
 0.0
 100
@@ -6185,21 +6185,21 @@ MARCO
 100
 AcDbText
  10
-366.0
+370.5
  20
-22.5
+26.5
  30
 0.0
  40
 1.1
   1
-03_PUBLISHED
+03_PUBLISHED · R01
   7
 ARIAL
  11
-366.0
+370.5
  21
-22.5
+26.5
  31
 0.0
 100
@@ -6217,9 +6217,9 @@ MARCO
 100
 AcDbText
  10
-387.5
+391.0
  20
-22.5
+26.5
  30
 0.0
  40
@@ -6229,9 +6229,9 @@ Unidades:
   7
 ARIAL
  11
-387.5
+391.0
  21
-22.5
+26.5
  31
 0.0
 100
@@ -6249,9 +6249,9 @@ MARCO
 100
 AcDbText
  10
-396.0
+399.0
  20
-22.5
+26.5
  30
 0.0
  40
@@ -6261,9 +6261,9 @@ m (cotas en msnm)
   7
 ARIAL
  11
-396.0
+399.0
  21
-22.5
+26.5
  31
 0.0
 100
@@ -6281,15 +6281,15 @@ MARCO
 100
 AcDbLine
  10
-325.5
+313.0
  20
-20.0
+24.0
  30
 0.0
  11
 415.5
  21
-20.0
+24.0
  31
 0.0
   0
@@ -6305,27 +6305,27 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-17.0
+21.0
  30
 0.0
  40
-1.0
+0.95
   1
-Elaboró
+Vo. Bo. del Cliente (M.I.C. Miguel Ángel Daza Merino): pendiente de revisión. TCT no firma por el Cliente.
   7
 ARIAL
  11
-327.5
+315.0
  21
-17.0
+21.0
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 B1
 330
@@ -6335,27 +6335,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-327.5
+313.0
  20
-14.5
+19.5
  30
 0.0
- 40
-0.9
-  1
-Jahzeel Almeida Velázquez
-  7
-ARIAL
  11
-327.5
+415.5
  21
-14.5
+19.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -6369,21 +6361,21 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-12.5
+17.0
  30
 0.0
  40
-0.9
+1.0
   1
-(JAV)
+Elaboró
   7
 ARIAL
  11
-327.5
+315.0
  21
-12.5
+17.0
  31
 0.0
 100
@@ -6401,21 +6393,21 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-9.5
+14.5
  30
 0.0
  40
-0.75
+0.9
   1
-Firma electrónica autorizada
+Jahzeel Almeida Velázquez
   7
 ARIAL
  11
-327.5
+315.0
  21
-9.5
+14.5
  31
 0.0
 100
@@ -6433,21 +6425,21 @@ MARCO
 100
 AcDbText
  10
-327.5
+315.0
  20
-7.5
+12.5
  30
 0.0
  40
-0.75
+0.9
   1
-13/12/2026
+(JAV)
   7
 ARIAL
  11
-327.5
+315.0
  21
-7.5
+12.5
  31
 0.0
 100
@@ -6465,21 +6457,21 @@ MARCO
 100
 AcDbText
  10
-349.5
+315.0
  20
-17.0
+9.5
  30
 0.0
  40
-1.0
+0.75
   1
-Revisó N1
+Firma electrónica autorizada
   7
 ARIAL
  11
-349.5
+315.0
  21
-17.0
+9.5
  31
 0.0
 100
@@ -6497,21 +6489,21 @@ MARCO
 100
 AcDbText
  10
-349.5
+315.0
  20
-14.5
+7.5
  30
 0.0
  40
-0.9
+0.75
   1
-Iván Segura Romero
+13/12/2026
   7
 ARIAL
  11
-349.5
+315.0
  21
-14.5
+7.5
  31
 0.0
 100
@@ -6529,21 +6521,21 @@ MARCO
 100
 AcDbText
  10
-349.5
+340.0
  20
-12.5
+17.0
  30
 0.0
  40
-0.9
+1.0
   1
-(ISR)
+Revisó N1
   7
 ARIAL
  11
-349.5
+340.0
  21
-12.5
+17.0
  31
 0.0
 100
@@ -6561,21 +6553,21 @@ MARCO
 100
 AcDbText
  10
-349.5
+340.0
  20
-9.5
+14.5
  30
 0.0
  40
-0.75
+0.9
   1
-Firma electrónica autorizada
+Iván Segura Romero
   7
 ARIAL
  11
-349.5
+340.0
  21
-9.5
+14.5
  31
 0.0
 100
@@ -6593,27 +6585,27 @@ MARCO
 100
 AcDbText
  10
-349.5
+340.0
  20
-7.5
+12.5
  30
 0.0
  40
-0.75
+0.9
   1
-13/12/2026
+(ISR)
   7
 ARIAL
  11
-349.5
+340.0
  21
-7.5
+12.5
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 BA
 330
@@ -6623,19 +6615,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-348.5
+340.0
  20
-5.0
+9.5
  30
 0.0
+ 40
+0.75
+  1
+Firma electrónica autorizada
+  7
+ARIAL
  11
-348.5
+340.0
  21
-20.0
+9.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -6649,27 +6649,27 @@ MARCO
 100
 AcDbText
  10
-371.5
+340.0
  20
-17.0
+7.5
  30
 0.0
  40
-1.0
+0.75
   1
-Revisó N2
+13/12/2026
   7
 ARIAL
  11
-371.5
+340.0
  21
-17.0
+7.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 BC
 330
@@ -6679,27 +6679,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-371.5
+339.0
  20
-14.5
+5.0
  30
 0.0
- 40
-0.9
-  1
-Clara Monserrat Castillo Díaz
-  7
-ARIAL
  11
-371.5
+339.0
  21
-14.5
+19.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -6713,21 +6705,21 @@ MARCO
 100
 AcDbText
  10
-371.5
+365.0
  20
-12.5
+17.0
  30
 0.0
  40
-0.9
+1.0
   1
-(CMCD)
+Revisó N2
   7
 ARIAL
  11
-371.5
+365.0
  21
-12.5
+17.0
  31
 0.0
 100
@@ -6745,21 +6737,21 @@ MARCO
 100
 AcDbText
  10
-371.5
+365.0
  20
-9.5
+14.5
  30
 0.0
  40
-0.75
+0.9
   1
-Firma electrónica autorizada
+Clara Monserrat Castillo Díaz
   7
 ARIAL
  11
-371.5
+365.0
  21
-9.5
+14.5
  31
 0.0
 100
@@ -6777,27 +6769,27 @@ MARCO
 100
 AcDbText
  10
-371.5
+365.0
  20
-7.5
+12.5
  30
 0.0
  40
-0.75
+0.9
   1
-13/12/2026
+(CMCD)
   7
 ARIAL
  11
-371.5
+365.0
  21
-7.5
+12.5
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 C0
 330
@@ -6807,19 +6799,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-370.5
+365.0
  20
-5.0
+9.5
  30
 0.0
+ 40
+0.75
+  1
+Firma electrónica autorizada
+  7
+ARIAL
  11
-370.5
+365.0
  21
-20.0
+9.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -6833,27 +6833,27 @@ MARCO
 100
 AcDbText
  10
-393.5
+365.0
  20
-17.0
+7.5
  30
 0.0
  40
-1.0
+0.75
   1
-Aprobó N3
+13/12/2026
   7
 ARIAL
  11
-393.5
+365.0
  21
-17.0
+7.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 C2
 330
@@ -6863,27 +6863,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-393.5
+364.0
  20
-14.5
+5.0
  30
 0.0
- 40
-0.9
-  1
-Ana Karen Gayosso Cabrera
-  7
-ARIAL
  11
-393.5
+364.0
  21
-14.5
+19.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -6897,21 +6889,21 @@ MARCO
 100
 AcDbText
  10
-393.5
+390.0
  20
-12.5
+17.0
  30
 0.0
  40
-0.9
+1.0
   1
-(AKGC)
+Aprobó N3
   7
 ARIAL
  11
-393.5
+390.0
  21
-12.5
+17.0
  31
 0.0
 100
@@ -6929,21 +6921,21 @@ MARCO
 100
 AcDbText
  10
-393.5
+390.0
  20
-9.5
+14.5
  30
 0.0
  40
-0.75
+0.9
   1
-Firma electrónica autorizada
+Ana Karen Gayosso Cabrera
   7
 ARIAL
  11
-393.5
+390.0
  21
-9.5
+14.5
  31
 0.0
 100
@@ -6961,7 +6953,71 @@ MARCO
 100
 AcDbText
  10
-393.5
+390.0
+ 20
+12.5
+ 30
+0.0
+ 40
+0.9
+  1
+(AKGC)
+  7
+ARIAL
+ 11
+390.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+MARCO
+100
+AcDbText
+ 10
+390.0
+ 20
+9.5
+ 30
+0.0
+ 40
+0.75
+  1
+Firma electrónica autorizada
+  7
+ARIAL
+ 11
+390.0
+ 21
+9.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+MARCO
+100
+AcDbText
+ 10
+390.0
  20
 7.5
  30
@@ -6973,7 +7029,7 @@ AcDbText
   7
 ARIAL
  11
-393.5
+390.0
  21
 7.5
  31
@@ -6983,7 +7039,7 @@ AcDbText
   0
 LINE
   5
-C6
+C8
 330
 17
 100
@@ -6993,81 +7049,17 @@ MARCO
 100
 AcDbLine
  10
-392.5
+389.0
  20
 5.0
  30
 0.0
  11
-392.5
+389.0
  21
-20.0
+19.5
  31
 0.0
-  0
-TEXT
-  5
-C7
-330
-17
-100
-AcDbEntity
-  8
-TEXTO
-100
-AcDbText
- 10
-325.5
- 20
-56.5
- 30
-0.0
- 40
-1.0
-  1
-Pavimento del entronque igual al del camino (PLA-PAV-001-R01). Señales según PLA-SEN-001-R01.
-  7
-ARIAL
- 11
-325.5
- 21
-56.5
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-C8
-330
-17
-100
-AcDbEntity
-  8
-TEXTO
-100
-AcDbText
- 10
-325.5
- 20
-58.3
- 30
-0.0
- 40
-1.0
-  1
-   entronque.
-  7
-ARIAL
- 11
-325.5
- 21
-58.3
- 31
-0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -7081,21 +7073,21 @@ TEXTO
 100
 AcDbText
  10
-325.5
+313.0
  20
-60.099999999999994
+60.5
  30
 0.0
  40
 1.0
   1
-Orientación y ancho (7.00 m) del camino existente de supuesto: verificar con levantamiento del
+   sujeto al levantamiento topográfico de detalle de cada entronque.
   7
 ARIAL
  11
-325.5
+313.0
  21
-60.099999999999994
+60.5
  31
 0.0
 100
@@ -7113,21 +7105,21 @@ TEXTO
 100
 AcDbText
  10
-325.5
+313.0
  20
-61.89999999999999
+62.3
  30
 0.0
  40
 1.0
   1
-   vehículo de proyecto DE-610 (C2).
+Los entronques en «T» con radios de 15 m son esquemas geométricos tipo: su trazo definitivo queda
   7
 ARIAL
  11
-325.5
+313.0
  21
-61.89999999999999
+62.3
  31
 0.0
 100
@@ -7145,21 +7137,21 @@ TEXTO
 100
 AcDbText
  10
-325.5
+313.0
  20
-63.69999999999999
+64.1
  30
 0.0
  40
 1.0
   1
-Entronque a nivel en «T» con alto (SR-6) en el camino nuevo. Radios de esquina de 15 m para el
+Pavimento del entronque igual al del camino (PLA-PAV-001-R01). Señales según PLA-SEN-001-R01.
   7
 ARIAL
  11
-325.5
+313.0
  21
-63.69999999999999
+64.1
  31
 0.0
 100
@@ -7177,9 +7169,137 @@ TEXTO
 100
 AcDbText
  10
-325.5
+313.0
  20
-65.99999999999999
+65.89999999999999
+ 30
+0.0
+ 40
+1.0
+  1
+   entronque.
+  7
+ARIAL
+ 11
+313.0
+ 21
+65.89999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+313.0
+ 20
+67.69999999999999
+ 30
+0.0
+ 40
+1.0
+  1
+Orientación y ancho (7.00 m) del camino existente de supuesto: verificar con levantamiento del
+  7
+ARIAL
+ 11
+313.0
+ 21
+67.69999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+313.0
+ 20
+69.49999999999999
+ 30
+0.0
+ 40
+1.0
+  1
+   vehículo de proyecto DE-610 (C2).
+  7
+ARIAL
+ 11
+313.0
+ 21
+69.49999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+313.0
+ 20
+71.29999999999998
+ 30
+0.0
+ 40
+1.0
+  1
+Entronque a nivel en «T» con alto (SR-6) en el camino nuevo. Radios de esquina de 15 m para el
+  7
+ARIAL
+ 11
+313.0
+ 21
+71.29999999999998
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+313.0
+ 20
+73.59999999999998
  30
 0.0
  40
@@ -7189,9 +7309,9 @@ NOTAS
   7
 ARIAL
  11
-325.5
+313.0
  21
-65.99999999999999
+73.59999999999998
  31
 0.0
 100
@@ -7199,7 +7319,7 @@ AcDbText
   0
 LINE
   5
-CD
+D1
 330
 17
 100
@@ -7223,7 +7343,7 @@ AcDbLine
   0
 LINE
   5
-CE
+D2
 330
 17
 100
@@ -7247,7 +7367,7 @@ AcDbLine
   0
 LINE
   5
-CF
+D3
 330
 17
 100
@@ -7271,7 +7391,7 @@ AcDbLine
   0
 LINE
   5
-D0
+D4
 330
 17
 100
@@ -7295,7 +7415,7 @@ AcDbLine
   0
 LINE
   5
-D1
+D5
 330
 17
 100
@@ -7321,7 +7441,7 @@ AcDbLine
   0
 TEXT
   5
-D2
+D6
 330
 17
 100
@@ -7353,7 +7473,7 @@ AcDbText
   0
 LINE
   5
-D3
+D7
 330
 17
 100
@@ -7377,7 +7497,7 @@ AcDbLine
   0
 LINE
   5
-D4
+D8
 330
 17
 100
@@ -7401,7 +7521,7 @@ AcDbLine
   0
 LINE
   5
-D5
+D9
 330
 17
 100
@@ -7425,7 +7545,7 @@ AcDbLine
   0
 TEXT
   5
-D6
+DA
 330
 17
 100
@@ -7459,7 +7579,7 @@ AcDbText
   0
 ARC
   5
-D7
+DB
 330
 17
 100
@@ -7485,7 +7605,7 @@ AcDbArc
   0
 ARC
   5
-D8
+DC
 330
 17
 100
@@ -7511,7 +7631,7 @@ AcDbArc
   0
 TEXT
   5
-D9
+DD
 330
 17
 100
@@ -7543,7 +7663,7 @@ AcDbText
   0
 TEXT
   5
-DA
+DE
 330
 17
 100
@@ -7575,7 +7695,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-DB
+DF
 330
 17
 100
@@ -7601,7 +7721,7 @@ AcDbPolyline
   0
 TEXT
   5
-DC
+E0
 330
 17
 100
@@ -7633,7 +7753,7 @@ AcDbText
   0
 CIRCLE
   5
-DD
+E1
 330
 17
 100
@@ -7653,7 +7773,7 @@ AcDbCircle
   0
 TEXT
   5
-DE
+E2
 330
 17
 100
@@ -7685,7 +7805,7 @@ AcDbText
   0
 CIRCLE
   5
-DF
+E3
 330
 17
 100
@@ -7705,7 +7825,7 @@ AcDbCircle
   0
 TEXT
   5
-E0
+E4
 330
 17
 100
@@ -7737,7 +7857,7 @@ AcDbText
   0
 CIRCLE
   5
-E1
+E5
 330
 17
 100
@@ -7757,7 +7877,7 @@ AcDbCircle
   0
 TEXT
   5
-E2
+E6
 330
 17
 100
@@ -7789,7 +7909,7 @@ AcDbText
   0
 TEXT
   5
-E3
+E7
 330
 17
 100
@@ -7821,7 +7941,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-E4
+E8
 330
 17
 100
@@ -7853,7 +7973,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-E5
+E9
 330
 17
 100
@@ -7887,7 +8007,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-E6
+EA
 330
 17
 100
@@ -7903,7 +8023,7 @@ AcDbPolyline
  43
 0.175
  10
-825.5
+813.0
  20
 5.0
  10
@@ -7913,131 +8033,11 @@ AcDbPolyline
  10
 915.5
  20
-52.5
+56.5
  10
-825.5
+813.0
  20
-52.5
-  0
-TEXT
-  5
-E7
-330
-17
-100
-AcDbEntity
-  8
-MARCO
-100
-AcDbText
- 10
-827.5
- 20
-45.5
- 30
-0.0
- 40
-2.1
-  1
-TERRACERÍAS Y CAMINOS TLAXCALTECAS, S.A. DE C.V. (TCT)
-  7
-ARIAL
- 11
-827.5
- 21
-45.5
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-E8
-330
-17
-100
-AcDbEntity
-  8
-MARCO
-100
-AcDbText
- 10
-827.5
- 20
-42.0
- 30
-0.0
- 40
-1.15
-  1
-Proyecto Ejecutivo CAR01 · Carretera San Nicolás / Fco. I. Madero – Sanctórum de Lázaro Cárdenas, Tlaxcala
-  7
-ARIAL
- 11
-827.5
- 21
-42.0
- 31
-0.0
-100
-AcDbText
-  0
-TEXT
-  5
-E9
-330
-17
-100
-AcDbEntity
-  8
-MARCO
-100
-AcDbText
- 10
-827.5
- 20
-39.5
- 30
-0.0
- 40
-1.15
-  1
-Cliente: M.I.C. Miguel Ángel Daza Merino · Camino tipo D · Vp 40 km/h · L = 4,003.57 m
-  7
-ARIAL
- 11
-827.5
- 21
-39.5
- 31
-0.0
-100
-AcDbText
-  0
-LINE
-  5
-EA
-330
-17
-100
-AcDbEntity
-  8
-MARCO
-100
-AcDbLine
- 10
-825.5
- 20
-37.5
- 30
-0.0
- 11
-915.5
- 21
-37.5
- 31
-0.0
+56.5
   0
 TEXT
   5
@@ -8051,21 +8051,21 @@ MARCO
 100
 AcDbText
  10
-827.5
+815.0
  20
-34.0
+49.5
  30
 0.0
  40
-1.7
+1.9
   1
-ENTRONQUES EN FCO. I. MADERO Y SANCTÓRUM
+TERRACERÍAS Y CAMINOS TLAXCALTECAS, S.A. DE C.V. (TCT)
   7
 ARIAL
  11
-827.5
+815.0
  21
-34.0
+49.5
  31
 0.0
 100
@@ -8083,27 +8083,27 @@ MARCO
 100
 AcDbText
  10
-827.5
+815.0
  20
-31.0
+46.0
  30
 0.0
  40
-1.25
+1.15
   1
-Sanctórum (4+003.57) · Esc. 1:500
+Proyecto Ejecutivo CAR01 · Carretera San Nicolás / Fco. I. Madero – Sanctórum de Lázaro Cárdenas, Tlaxcala
   7
 ARIAL
  11
-827.5
+815.0
  21
-31.0
+46.0
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 ED
 330
@@ -8113,21 +8113,29 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-825.5
+815.0
  20
-29.0
+43.5
  30
 0.0
+ 40
+1.15
+  1
+Cliente: M.I.C. Miguel Ángel Daza Merino · Camino tipo D · Vp 40 km/h · L = 4,003.57 m
+  7
+ARIAL
  11
-915.5
+815.0
  21
-29.0
+43.5
  31
 0.0
+100
+AcDbText
   0
-TEXT
+LINE
   5
 EE
 330
@@ -8137,27 +8145,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-827.5
+813.0
  20
-26.0
+41.5
  30
 0.0
- 40
-1.0
-  1
-Clave:
-  7
-ARIAL
  11
-827.5
+915.5
  21
-26.0
+41.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -8171,21 +8171,21 @@ MARCO
 100
 AcDbText
  10
-836.0
+815.0
  20
-26.0
+38.0
  30
 0.0
  40
-1.1
+1.7
   1
-CAR01-TCT-TR01-PLA-GEO-004-R01-R01
+ENTRONQUES EN FCO. I. MADERO Y SANCTÓRUM
   7
 ARIAL
  11
-836.0
+815.0
  21
-26.0
+38.0
  31
 0.0
 100
@@ -8203,27 +8203,27 @@ MARCO
 100
 AcDbText
  10
-857.5
+815.0
  20
-26.0
+35.0
  30
 0.0
  40
-1.0
+1.25
   1
-Hoja:
+Sanctórum (4+003.57) · Esc. 1:500
   7
 ARIAL
  11
-857.5
+815.0
  21
-26.0
+35.0
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 F1
 330
@@ -8233,27 +8233,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-866.0
+813.0
  20
-26.0
+33.0
  30
 0.0
- 40
-1.1
-  1
-2 de 2
-  7
-ARIAL
  11
-866.0
+915.5
  21
-26.0
+33.0
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -8267,21 +8259,21 @@ MARCO
 100
 AcDbText
  10
-887.5
+815.0
  20
-26.0
+30.0
  30
 0.0
  40
 1.0
   1
-Escala:
+Clave:
   7
 ARIAL
  11
-887.5
+815.0
  21
-26.0
+30.0
  31
 0.0
 100
@@ -8299,21 +8291,21 @@ MARCO
 100
 AcDbText
  10
-896.0
+821.5
  20
-26.0
+30.0
  30
 0.0
  40
 1.1
   1
-1:500
+CAR01-TCT-TR01-PLA-GEO-004-R01-R01
   7
 ARIAL
  11
-896.0
+821.5
  21
-26.0
+30.0
  31
 0.0
 100
@@ -8331,21 +8323,21 @@ MARCO
 100
 AcDbText
  10
-827.5
+860.0
  20
-22.5
+30.0
  30
 0.0
  40
 1.0
   1
-Fecha:
+Hoja:
   7
 ARIAL
  11
-827.5
+860.0
  21
-22.5
+30.0
  31
 0.0
 100
@@ -8363,21 +8355,21 @@ MARCO
 100
 AcDbText
  10
-836.0
+870.5
  20
-22.5
+30.0
  30
 0.0
  40
 1.1
   1
-13/12/2026
+2 de 2
   7
 ARIAL
  11
-836.0
+870.5
  21
-22.5
+30.0
  31
 0.0
 100
@@ -8395,21 +8387,21 @@ MARCO
 100
 AcDbText
  10
-857.5
+891.0
  20
-22.5
+30.0
  30
 0.0
  40
 1.0
   1
-Estado CDE:
+Escala:
   7
 ARIAL
  11
-857.5
+891.0
  21
-22.5
+30.0
  31
 0.0
 100
@@ -8427,21 +8419,21 @@ MARCO
 100
 AcDbText
  10
-866.0
+899.0
  20
-22.5
+30.0
  30
 0.0
  40
 1.1
   1
-03_PUBLISHED
+1:500
   7
 ARIAL
  11
-866.0
+899.0
  21
-22.5
+30.0
  31
 0.0
 100
@@ -8459,21 +8451,21 @@ MARCO
 100
 AcDbText
  10
-887.5
+815.0
  20
-22.5
+26.5
  30
 0.0
  40
 1.0
   1
-Unidades:
+Fecha:
   7
 ARIAL
  11
-887.5
+815.0
  21
-22.5
+26.5
  31
 0.0
 100
@@ -8491,27 +8483,27 @@ MARCO
 100
 AcDbText
  10
-896.0
+821.5
  20
-22.5
+26.5
  30
 0.0
  40
 1.1
   1
-m (cotas en msnm)
+13/12/2026
   7
 ARIAL
  11
-896.0
+821.5
  21
-22.5
+26.5
  31
 0.0
 100
 AcDbText
   0
-LINE
+TEXT
   5
 FA
 330
@@ -8521,19 +8513,27 @@ AcDbEntity
   8
 MARCO
 100
-AcDbLine
+AcDbText
  10
-825.5
+860.0
  20
-20.0
+26.5
  30
 0.0
+ 40
+1.0
+  1
+Estado CDE:
+  7
+ARIAL
  11
-915.5
+860.0
  21
-20.0
+26.5
  31
 0.0
+100
+AcDbText
   0
 TEXT
   5
@@ -8547,21 +8547,21 @@ MARCO
 100
 AcDbText
  10
-827.5
+870.5
  20
-17.0
+26.5
  30
 0.0
  40
-1.0
+1.1
   1
-Elaboró
+03_PUBLISHED · R01
   7
 ARIAL
  11
-827.5
+870.5
  21
-17.0
+26.5
  31
 0.0
 100
@@ -8579,21 +8579,21 @@ MARCO
 100
 AcDbText
  10
-827.5
+891.0
  20
-14.5
+26.5
  30
 0.0
  40
-0.9
+1.0
   1
-Jahzeel Almeida Velázquez
+Unidades:
   7
 ARIAL
  11
-827.5
+891.0
  21
-14.5
+26.5
  31
 0.0
 100
@@ -8611,27 +8611,27 @@ MARCO
 100
 AcDbText
  10
-827.5
+899.0
  20
-12.5
+26.5
  30
 0.0
  40
-0.9
+1.1
   1
-(JAV)
+m (cotas en msnm)
   7
 ARIAL
  11
-827.5
+899.0
  21
-12.5
+26.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 FE
 330
@@ -8641,27 +8641,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-827.5
+813.0
  20
-9.5
+24.0
  30
 0.0
- 40
-0.75
-  1
-Firma electrónica autorizada
-  7
-ARIAL
  11
-827.5
+915.5
  21
-9.5
+24.0
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -8675,27 +8667,27 @@ MARCO
 100
 AcDbText
  10
-827.5
+815.0
  20
-7.5
+21.0
  30
 0.0
  40
-0.75
+0.95
   1
-13/12/2026
+Vo. Bo. del Cliente (M.I.C. Miguel Ángel Daza Merino): pendiente de revisión. TCT no firma por el Cliente.
   7
 ARIAL
  11
-827.5
+815.0
  21
-7.5
+21.0
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 100
 330
@@ -8705,27 +8697,19 @@ AcDbEntity
   8
 MARCO
 100
-AcDbText
+AcDbLine
  10
-849.5
+813.0
  20
-17.0
+19.5
  30
 0.0
- 40
-1.0
-  1
-Revisó N1
-  7
-ARIAL
  11
-849.5
+915.5
  21
-17.0
+19.5
  31
 0.0
-100
-AcDbText
   0
 TEXT
   5
@@ -8739,21 +8723,21 @@ MARCO
 100
 AcDbText
  10
-849.5
+815.0
  20
-14.5
+17.0
  30
 0.0
  40
-0.9
+1.0
   1
-Iván Segura Romero
+Elaboró
   7
 ARIAL
  11
-849.5
+815.0
  21
-14.5
+17.0
  31
 0.0
 100
@@ -8771,21 +8755,21 @@ MARCO
 100
 AcDbText
  10
-849.5
+815.0
  20
-12.5
+14.5
  30
 0.0
  40
 0.9
   1
-(ISR)
+Jahzeel Almeida Velázquez
   7
 ARIAL
  11
-849.5
+815.0
  21
-12.5
+14.5
  31
 0.0
 100
@@ -8803,21 +8787,21 @@ MARCO
 100
 AcDbText
  10
-849.5
+815.0
  20
-9.5
+12.5
  30
 0.0
  40
-0.75
+0.9
   1
-Firma electrónica autorizada
+(JAV)
   7
 ARIAL
  11
-849.5
+815.0
  21
-9.5
+12.5
  31
 0.0
 100
@@ -8835,7 +8819,39 @@ MARCO
 100
 AcDbText
  10
-849.5
+815.0
+ 20
+9.5
+ 30
+0.0
+ 40
+0.75
+  1
+Firma electrónica autorizada
+  7
+ARIAL
+ 11
+815.0
+ 21
+9.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+105
+330
+17
+100
+AcDbEntity
+  8
+MARCO
+100
+AcDbText
+ 10
+815.0
  20
 7.5
  30
@@ -8847,37 +8863,13 @@ AcDbText
   7
 ARIAL
  11
-849.5
+815.0
  21
 7.5
  31
 0.0
 100
 AcDbText
-  0
-LINE
-  5
-105
-330
-17
-100
-AcDbEntity
-  8
-MARCO
-100
-AcDbLine
- 10
-848.5
- 20
-5.0
- 30
-0.0
- 11
-848.5
- 21
-20.0
- 31
-0.0
   0
 TEXT
   5
@@ -8891,7 +8883,7 @@ MARCO
 100
 AcDbText
  10
-871.5
+840.0
  20
 17.0
  30
@@ -8899,11 +8891,11 @@ AcDbText
  40
 1.0
   1
-Revisó N2
+Revisó N1
   7
 ARIAL
  11
-871.5
+840.0
  21
 17.0
  31
@@ -8923,7 +8915,7 @@ MARCO
 100
 AcDbText
  10
-871.5
+840.0
  20
 14.5
  30
@@ -8931,11 +8923,11 @@ AcDbText
  40
 0.9
   1
-Clara Monserrat Castillo Díaz
+Iván Segura Romero
   7
 ARIAL
  11
-871.5
+840.0
  21
 14.5
  31
@@ -8955,7 +8947,7 @@ MARCO
 100
 AcDbText
  10
-871.5
+840.0
  20
 12.5
  30
@@ -8963,11 +8955,11 @@ AcDbText
  40
 0.9
   1
-(CMCD)
+(ISR)
   7
 ARIAL
  11
-871.5
+840.0
  21
 12.5
  31
@@ -8987,7 +8979,7 @@ MARCO
 100
 AcDbText
  10
-871.5
+840.0
  20
 9.5
  30
@@ -8999,7 +8991,7 @@ Firma electrónica autorizada
   7
 ARIAL
  11
-871.5
+840.0
  21
 9.5
  31
@@ -9019,7 +9011,7 @@ MARCO
 100
 AcDbText
  10
-871.5
+840.0
  20
 7.5
  30
@@ -9031,7 +9023,7 @@ AcDbText
   7
 ARIAL
  11
-871.5
+840.0
  21
 7.5
  31
@@ -9051,15 +9043,15 @@ MARCO
 100
 AcDbLine
  10
-870.5
+839.0
  20
 5.0
  30
 0.0
  11
-870.5
+839.0
  21
-20.0
+19.5
  31
 0.0
   0
@@ -9075,7 +9067,7 @@ MARCO
 100
 AcDbText
  10
-893.5
+865.0
  20
 17.0
  30
@@ -9083,11 +9075,11 @@ AcDbText
  40
 1.0
   1
-Aprobó N3
+Revisó N2
   7
 ARIAL
  11
-893.5
+865.0
  21
 17.0
  31
@@ -9107,7 +9099,7 @@ MARCO
 100
 AcDbText
  10
-893.5
+865.0
  20
 14.5
  30
@@ -9115,11 +9107,11 @@ AcDbText
  40
 0.9
   1
-Ana Karen Gayosso Cabrera
+Clara Monserrat Castillo Díaz
   7
 ARIAL
  11
-893.5
+865.0
  21
 14.5
  31
@@ -9139,7 +9131,7 @@ MARCO
 100
 AcDbText
  10
-893.5
+865.0
  20
 12.5
  30
@@ -9147,11 +9139,11 @@ AcDbText
  40
 0.9
   1
-(AKGC)
+(CMCD)
   7
 ARIAL
  11
-893.5
+865.0
  21
 12.5
  31
@@ -9171,7 +9163,7 @@ MARCO
 100
 AcDbText
  10
-893.5
+865.0
  20
 9.5
  30
@@ -9183,7 +9175,7 @@ Firma electrónica autorizada
   7
 ARIAL
  11
-893.5
+865.0
  21
 9.5
  31
@@ -9203,7 +9195,7 @@ MARCO
 100
 AcDbText
  10
-893.5
+865.0
  20
 7.5
  30
@@ -9215,7 +9207,7 @@ AcDbText
   7
 ARIAL
  11
-893.5
+865.0
  21
 7.5
  31
@@ -9235,15 +9227,15 @@ MARCO
 100
 AcDbLine
  10
-892.5
+864.0
  20
 5.0
  30
 0.0
  11
-892.5
+864.0
  21
-20.0
+19.5
  31
 0.0
   0
@@ -9255,25 +9247,25 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-825.5
+890.0
  20
-56.5
+17.0
  30
 0.0
  40
 1.0
   1
-Pavimento del entronque igual al del camino (PLA-PAV-001-R01). Señales según PLA-SEN-001-R01.
+Aprobó N3
   7
 ARIAL
  11
-825.5
+890.0
  21
-56.5
+17.0
  31
 0.0
 100
@@ -9287,25 +9279,25 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-825.5
+890.0
  20
-58.3
+14.5
  30
 0.0
  40
-1.0
+0.9
   1
-   entronque.
+Ana Karen Gayosso Cabrera
   7
 ARIAL
  11
-825.5
+890.0
  21
-58.3
+14.5
  31
 0.0
 100
@@ -9319,25 +9311,25 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-825.5
+890.0
  20
-60.099999999999994
+12.5
  30
 0.0
  40
-1.0
+0.9
   1
-Orientación y ancho (7.00 m) del camino existente de supuesto: verificar con levantamiento del
+(AKGC)
   7
 ARIAL
  11
-825.5
+890.0
  21
-60.099999999999994
+12.5
  31
 0.0
 100
@@ -9351,25 +9343,25 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-825.5
+890.0
  20
-61.89999999999999
+9.5
  30
 0.0
  40
-1.0
+0.75
   1
-   vehículo de proyecto DE-610 (C2).
+Firma electrónica autorizada
   7
 ARIAL
  11
-825.5
+890.0
  21
-61.89999999999999
+9.5
  31
 0.0
 100
@@ -9383,33 +9375,57 @@ TEXT
 100
 AcDbEntity
   8
-TEXTO
+MARCO
 100
 AcDbText
  10
-825.5
+890.0
  20
-63.69999999999999
+7.5
  30
 0.0
  40
-1.0
+0.75
   1
-Entronque a nivel en «T» con alto (SR-6) en el camino nuevo. Radios de esquina de 15 m para el
+13/12/2026
   7
 ARIAL
  11
-825.5
+890.0
  21
-63.69999999999999
+7.5
  31
 0.0
 100
 AcDbText
   0
-TEXT
+LINE
   5
 117
+330
+17
+100
+AcDbEntity
+  8
+MARCO
+100
+AcDbLine
+ 10
+889.0
+ 20
+5.0
+ 30
+0.0
+ 11
+889.0
+ 21
+19.5
+ 31
+0.0
+  0
+TEXT
+  5
+118
 330
 17
 100
@@ -9419,9 +9435,233 @@ TEXTO
 100
 AcDbText
  10
-825.5
+813.0
  20
-65.99999999999999
+60.5
+ 30
+0.0
+ 40
+1.0
+  1
+   sujeto al levantamiento topográfico de detalle de cada entronque.
+  7
+ARIAL
+ 11
+813.0
+ 21
+60.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+119
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+813.0
+ 20
+62.3
+ 30
+0.0
+ 40
+1.0
+  1
+Los entronques en «T» con radios de 15 m son esquemas geométricos tipo: su trazo definitivo queda
+  7
+ARIAL
+ 11
+813.0
+ 21
+62.3
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11A
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+813.0
+ 20
+64.1
+ 30
+0.0
+ 40
+1.0
+  1
+Pavimento del entronque igual al del camino (PLA-PAV-001-R01). Señales según PLA-SEN-001-R01.
+  7
+ARIAL
+ 11
+813.0
+ 21
+64.1
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11B
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+813.0
+ 20
+65.89999999999999
+ 30
+0.0
+ 40
+1.0
+  1
+   entronque.
+  7
+ARIAL
+ 11
+813.0
+ 21
+65.89999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11C
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+813.0
+ 20
+67.69999999999999
+ 30
+0.0
+ 40
+1.0
+  1
+Orientación y ancho (7.00 m) del camino existente de supuesto: verificar con levantamiento del
+  7
+ARIAL
+ 11
+813.0
+ 21
+67.69999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11D
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+813.0
+ 20
+69.49999999999999
+ 30
+0.0
+ 40
+1.0
+  1
+   vehículo de proyecto DE-610 (C2).
+  7
+ARIAL
+ 11
+813.0
+ 21
+69.49999999999999
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11E
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+813.0
+ 20
+71.29999999999998
+ 30
+0.0
+ 40
+1.0
+  1
+Entronque a nivel en «T» con alto (SR-6) en el camino nuevo. Radios de esquina de 15 m para el
+  7
+ARIAL
+ 11
+813.0
+ 21
+71.29999999999998
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+11F
+330
+17
+100
+AcDbEntity
+  8
+TEXTO
+100
+AcDbText
+ 10
+813.0
+ 20
+73.59999999999998
  30
 0.0
  40
@@ -9431,9 +9671,9 @@ NOTAS
   7
 ARIAL
  11
-825.5
+813.0
  21
-65.99999999999999
+73.59999999999998
  31
 0.0
 100
@@ -9441,7 +9681,7 @@ AcDbText
   0
 LINE
   5
-118
+120
 330
 17
 100
@@ -9465,7 +9705,7 @@ AcDbLine
   0
 LINE
   5
-119
+121
 330
 17
 100
@@ -9489,7 +9729,7 @@ AcDbLine
   0
 LINE
   5
-11A
+122
 330
 17
 100
@@ -9513,7 +9753,7 @@ AcDbLine
   0
 LINE
   5
-11B
+123
 330
 17
 100
@@ -9537,7 +9777,7 @@ AcDbLine
   0
 LINE
   5
-11C
+124
 330
 17
 100
@@ -9563,7 +9803,7 @@ AcDbLine
   0
 TEXT
   5
-11D
+125
 330
 17
 100
@@ -9595,7 +9835,7 @@ AcDbText
   0
 LINE
   5
-11E
+126
 330
 17
 100
@@ -9619,7 +9859,7 @@ AcDbLine
   0
 LINE
   5
-11F
+127
 330
 17
 100
@@ -9643,7 +9883,7 @@ AcDbLine
   0
 LINE
   5
-120
+128
 330
 17
 100
@@ -9667,7 +9907,7 @@ AcDbLine
   0
 TEXT
   5
-121
+129
 330
 17
 100
@@ -9701,7 +9941,7 @@ AcDbText
   0
 ARC
   5
-122
+12A
 330
 17
 100
@@ -9727,7 +9967,7 @@ AcDbArc
   0
 ARC
   5
-123
+12B
 330
 17
 100
@@ -9753,7 +9993,7 @@ AcDbArc
   0
 TEXT
   5
-124
+12C
 330
 17
 100
@@ -9785,7 +10025,7 @@ AcDbText
   0
 TEXT
   5
-125
+12D
 330
 17
 100
@@ -9817,7 +10057,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-126
+12E
 330
 17
 100
@@ -9843,7 +10083,7 @@ AcDbPolyline
   0
 TEXT
   5
-127
+12F
 330
 17
 100
@@ -9875,7 +10115,7 @@ AcDbText
   0
 CIRCLE
   5
-128
+130
 330
 17
 100
@@ -9895,7 +10135,7 @@ AcDbCircle
   0
 TEXT
   5
-129
+131
 330
 17
 100
@@ -9927,7 +10167,7 @@ AcDbText
   0
 CIRCLE
   5
-12A
+132
 330
 17
 100
@@ -9947,7 +10187,7 @@ AcDbCircle
   0
 TEXT
   5
-12B
+133
 330
 17
 100
@@ -9979,7 +10219,7 @@ AcDbText
   0
 CIRCLE
   5
-12C
+134
 330
 17
 100
@@ -9999,7 +10239,7 @@ AcDbCircle
   0
 TEXT
   5
-12D
+135
 330
 17
 100
@@ -10031,7 +10271,7 @@ AcDbText
   0
 TEXT
   5
-12E
+136
 330
 17
 100
@@ -11151,7 +11391,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-131
+139
   0
 DICTIONARYVAR
   5
@@ -11163,7 +11403,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-13T22:38:46.080870+00:00
+1.4.5 @ 2026-12-14T23:55:22.033804+00:00
   0
 VISUALSTYLE
   5
@@ -17717,7 +17957,7 @@ strokes_ogs.tif
   0
 DICTIONARYVAR
   5
-131
+139
 330
 2D
 100
@@ -17725,7 +17965,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-13T22:38:46.090667+00:00
+1.4.5 @ 2026-12-14T23:55:22.041692+00:00
   0
 ENDSEC
   0
